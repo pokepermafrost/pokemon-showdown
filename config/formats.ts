@@ -18,10 +18,23 @@ The column value will be ignored for repeat sections.
 */
 
 export const Formats: import('../sim/dex-formats').FormatList = [
-
+  { section: "Pokémon Permafrost" },
+	{
+		name: "[Gen 9] Permafrost Doubles",
+		gameType: "doubles",
+		ruleset: ["Standard AG", "+CAP"],
+		mod: "permafrost",
+	},
+	{
+		name: "[Gen 9] Permafrost Singles",
+		gameType: "singles",
+		ruleset: ["Standard AG", "+CAP"],
+		mod: "permafrost",
+	},
+  
+/*
 	// Featured Tiers
 	///////////////////////////////////////////////////////////////////
-
 	{
 		section: "Featured Tiers",
 	},
@@ -6102,4 +6115,5 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		battle: { trunc: Math.trunc },
 		ruleset: ['HP Percentage Mod', 'Cancel Mod', 'Desync Clause Mod', 'Max Team Size = 24', 'Max Move Count = 24', 'Max Level = 9999', 'Default Level = 100'],
 	},
+*/
 ];
