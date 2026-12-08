@@ -1,63 +1,63 @@
 export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable = {
   "fawnyr": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "panduneyr": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "longdeerbyen": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
   "glimbryo": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "kevlisk": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "dravilisk": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
   "unicalf": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "maneepy": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "tuskegrace": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
   "arctox": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "lagopox": {
     "tier": "UU",
     "doublesTier": "DUU"
   },
   "bundra": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "spectare": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
   "pawnd": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "quaxelot": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "majeider": {
     "tier": "OU",
@@ -68,12 +68,12 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "doublesTier": "DOU"
   },
   "cryosect": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "cryosectrevealed": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "stalacmite": {
     "tier": "OU",
@@ -92,20 +92,20 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "doublesTier": "DOU"
   },
   "hemasect": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "plasmite": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
   "plasmitemega": {
-    "tier": "OU",
-    "doublesTier": "DOU"
+    "tier": "Uber",
+    "doublesTier": "DUber"
   },
   "pyrosect": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "thermmite": {
     "tier": "OU",
@@ -116,12 +116,12 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "doublesTier": "DOU"
   },
   "volar": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "voletage": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "voletorb": {
     "tier": "OU",
@@ -132,8 +132,8 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "doublesTier": "DUber"
   },
   "bawr": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "terribawr": {
     "tier": "OU",
@@ -144,28 +144,28 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "doublesTier": "DUber"
   },
   "baberry": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "overkrone": {
-    "tier": "OU",
-    "doublesTier": "DOU"
+    "tier": "Uber",
+    "doublesTier": "DUber"
   },
   "pebboal": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "geoggernaut": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "kullwark": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
   "silipup": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "vermarund": {
     "tier": "OU",
@@ -184,16 +184,16 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "doublesTier": "DOU"
   },
   "tamuffin": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "pufflend": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "OU",
+    "doublesTier": "DOU"
   },
   "alegury": {
-    "tier": "LC",
-    "doublesTier": "LC"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "aquwolf": {
     "tier": "OU",
@@ -204,16 +204,16 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "doublesTier": "DOU"
   },
   "fishnack": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "OU",
+    "doublesTier": "DOU"
   },
   "fishnackchips": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "OU",
+    "doublesTier": "DOU"
   },
   "fishnacksoup": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "OU",
+    "doublesTier": "DOU"
   },
   "hextolas": {
     "tier": "OU",
