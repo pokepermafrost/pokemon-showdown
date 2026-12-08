@@ -22,13 +22,13 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	{
 		name: "[Gen 9] Permafrost Doubles",
 		gameType: "doubles",
-		ruleset: ["Standard AG", "+CAP"],
+		ruleset: ["Standard AG", "+CAP", "Adjust Level Down = 50"],
 		mod: "permafrost",
 	},
 	{
 		name: "[Gen 9] Permafrost Singles",
 		gameType: "singles",
-		ruleset: ["Standard AG", "+CAP"],
+		ruleset: ["Standard AG", "+CAP", "Adjust Level Down = 50"],
 		mod: "permafrost",
 	},
   
