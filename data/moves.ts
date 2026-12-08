@@ -21518,8 +21518,8 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 			},
 			// TODO(permafrost): Test this.
 			onTryMove(source, target, move) {
-				if (target.isGrounded() && ["reflect", "lightscreen", "auroraveil"].includes(move.id)) {
-					this.add('-activate', target, 'move: Dark Terrain');
+				if (source.isGrounded() && ["reflect", "lightscreen", "auroraveil"].includes(move.id)) {
+					this.add('-activate', source, 'move: Dark Terrain');
 					return null;
 				}
 			},

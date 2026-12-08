@@ -2376,4 +2376,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		block: "  It sprung the ambush!",
 		transform: "{POKEMON}'s true form was revealed!",
 	},
+	darksurge: {
+		name: "Dark Surge",
+		shortDesc: "On switch-in, this Pokemon summons Dark Terrain.",
+	},
 };

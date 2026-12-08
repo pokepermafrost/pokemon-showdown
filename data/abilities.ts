@@ -5750,7 +5750,6 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
     rating: 4,
     num: 2001,
   },
-
   castling: {
     onAnyRedirectTarget(target, source, source2, move) {
       const holder: Pokemon = this.effectState.target;
@@ -5787,7 +5786,6 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
     rating: 2.5,
     num: 2002,
   },
-
   detonate: {
     onModifyTypePriority: -1,
     onModifyType(move, pokemon) {
@@ -5820,7 +5818,6 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
     rating: 4,
     num: 2003,
   },
-
   bloodbattery: {
     onTryHealPriority: 1,
     onTryHeal(damage, target, source, effect) {
@@ -5842,7 +5839,6 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
     rating: 3,
     num: 2004,
   },
-
   icyambush: {
     onDamagePriority: 1,
     onDamage(damage, target, source, effect) {
@@ -5955,7 +5951,6 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
     rating: 3,
     num: 2005,
   },
-
   carburization: {
     onTryHit(target, source, move) {
       if (target !== source && move.type === "Fire") {
@@ -5990,4 +5985,13 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
     rating: 3,
     num: 2006,
   },
+	darksurge: {
+		onStart(source) {
+			this.field.setTerrain('darkterrain');
+		},
+		flags: {},
+		name: "Dark Surge",
+		rating: 4,
+		num: 2007,
+	},
 };

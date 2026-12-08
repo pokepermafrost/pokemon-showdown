@@ -367,6 +367,11 @@ export const DefaultText: { [id: IDEntry]: DefaultText } = {
 		end: "  The weirdness disappeared from the battlefield!",
 		block: "  {POKEMON} is protected by the Psychic Terrain!",
 	},
+	darkterrain: {
+		start: "  The battlefield got dark!",
+		end: "  The darkness disappeared from the battlefield!",
+		block: "  {POKEMON} can't set screens in the darkness!",
+	},
 
 	// field effects
 	gravity: {
