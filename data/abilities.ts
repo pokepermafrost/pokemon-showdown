@@ -6011,5 +6011,19 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		name: "See Food",
 		rating: 2,
 		num: 2008,
+	},
+	dogsled: {
+		onModifySpePriority: 5,
+		onModifySpe(spe, pokemon) {
+			for (const allyActive of pokemon.allies()) {
+				if (allyActive.hasAbility('dogsled')) {
+					return this.chainModify(1.5);
+				}
+			}
+		},
+		flags: {},
+		name: "Dogsled",
+		rating: 2,
+		num: 2009,
 	}
 };

@@ -2385,5 +2385,10 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		shortDesc: "Knocking out this Pokémon gives an omniboost.",
 		start: "The battlers look hungrily at {POKEMON}!",
 		activate: "  {POKEMON} was boosted by the delicious meal!"
-	}
+	},
+	dogsled: {
+		name: "Dogsled",
+		desc: "If an active ally has this Ability, this Pokemon's Speed is multiplied by 1.5.",
+		shortDesc: "If an active ally has this Ability, this Pokemon's Speed is 1.5×.",
+	},
 };
