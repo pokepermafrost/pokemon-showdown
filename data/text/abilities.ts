@@ -2380,4 +2380,10 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		name: "Dark Surge",
 		shortDesc: "On switch-in, this Pokemon summons Dark Terrain.",
 	},
+	seefood: {
+		name: "See Food",
+		shortDesc: "Knocking out this Pokémon gives an omniboost.",
+		start: "The battlers look hungrily at {POKEMON}!",
+		activate: "  {POKEMON} was boosted by the delicious meal!"
+	}
 };

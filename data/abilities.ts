@@ -5994,4 +5994,22 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		rating: 4,
 		num: 2007,
 	},
+	seefood: {
+		onSwitchInPriority: 1,
+		onStart(pokemon) {
+			this.add('-ability', pokemon, 'See Food');
+		},
+		onDamagingHitOrder: 1,
+		onDamagingHit(damage, target, source, move) {
+			if (!target.hp) {
+				// TODO(permafrost): This says "Killer's See Food which isn't quite right."
+				this.add('-activate', source, 'ability: See Food');
+				this.boost({ atk: 2, spa: 2, spe: 2, def: 2, spd: 2 }, source, source, null, true);
+			}
+		},
+		flags: {},
+		name: "See Food",
+		rating: 2,
+		num: 2008,
+	}
 };
