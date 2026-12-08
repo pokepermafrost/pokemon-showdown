@@ -21583,7 +21583,6 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		priority: 0,
 		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
 		onBasePower(basePower, source, target) {
-			console.log(target.volatiles);
 			if (target.volatiles['trapped'] || target.volatiles['partiallytrapped']) {
 				return this.chainModify(1.5);
 			}
