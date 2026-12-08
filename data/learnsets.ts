@@ -1887,11 +1887,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
     "learnset": {
       "featherdance": [
         "9L1"
-      ]
-    }
-  },
-  "majeiderm": {
-    "learnset": {
+      ],
       "peck": [
         "9L1"
       ],
