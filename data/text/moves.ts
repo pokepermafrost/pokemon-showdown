@@ -7742,11 +7742,21 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
     name: "Cross Capture",
     shortDesc: "Attacking diagonally in a double battle: 1.5× power.",
   },
+	darkterrain: {
+		name: "Dark Terrain",
+		desc: "For 5 turns, the terrain becomes Dark Terrain. During the effect, the power of Psychic-type attacks used against grounded Pokemon is multiplied by 0.5 and grounded Pokemon set Reflect, Light Screen, or Aurora Veil. Fails if the current terrain is Dark Terrain.",
+		shortDesc: "5 turns. Can't set screens, -Psychic power vs grounded.",
+	},
   dragonwave: {
     name: "Dragon Wave",
     desc: "Lowers the user's Defense and Special Defense by 1 stage.",
     shortDesc: "Lowers the user's Defense and Sp. Def by 1.",
   },
+	frostnip: {
+		name: "Frostnip",
+		desc: "Freezes the target.",
+		shortDesc: "Freezes the target.",
+	},
   makeitsnow: {
 		name: "Make It Snow",
 		shortDesc: "Starts Snow. Lowers the user's Sp. Atk by 1. Hits foe(s).",
