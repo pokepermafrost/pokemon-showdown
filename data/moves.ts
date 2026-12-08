@@ -21548,4 +21548,29 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		zMove: { boost: { spd: 1 } },
 		contestType: "Beautiful",
 	},
+	defrost: {
+		num: 2010,
+		accuracy: 100,
+		basePower: 130,
+		category: "Special",
+		name: "Defrost",
+		pp: 5,
+		priority: 0,
+		// TODO: Should heal burns on the target?
+		flags: { protect: 1, mirror: 1, metronome: 1 },
+		onTryMove(pokemon, target, move) {
+			if (pokemon.hasType('Ice')) return;
+			this.add('-fail', pokemon, 'move: Defrost');
+			this.attrLastMove('[still]');
+			return null;
+		},
+		self: {
+			onHit(pokemon) {
+				pokemon.setType(pokemon.getTypes(true).map(type => type === "Ice" ? "???" : type));
+				this.add('-start', pokemon, 'typechange', pokemon.getTypes().join('/'), '[from] move: Defrost');
+			},
+		},
+		target: "normal",
+		type: "Ice",
+	},
 };

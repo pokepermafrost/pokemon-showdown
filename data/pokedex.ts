@@ -1223,7 +1223,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     ],
     "abilities": {
       "0": "Dogsled",
-      "H": "Psy. Surge"
+      "H": "Psychic Surge"
     },
     "baseStats": {
       "hp": 70,

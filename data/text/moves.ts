@@ -7747,6 +7747,12 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "For 5 turns, the terrain becomes Dark Terrain. During the effect, the power of Psychic-type attacks used against grounded Pokemon is multiplied by 0.5 and grounded Pokemon set Reflect, Light Screen, or Aurora Veil. Fails if the current terrain is Dark Terrain.",
 		shortDesc: "5 turns. Can't set screens, -Psychic power vs grounded.",
 	},
+	defrost: {
+		name: "Defrost",
+		desc: "Fails unless the user is an Ice type. If this move is successful and the user is not Terastallized, the user's Ice type becomes typeless as long as it remains active.",
+		shortDesc: "User's Ice type becomes typeless; must be Ice.",
+		typeChange: "  {POKEMON} defrosted itself!",
+	},
   dragonwave: {
     name: "Dragon Wave",
     desc: "Lowers the user's Defense and Special Defense by 1 stage.",
