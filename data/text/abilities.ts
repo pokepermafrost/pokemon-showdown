@@ -2391,4 +2391,9 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		desc: "If an active ally has this Ability, this Pokemon's Speed is multiplied by 1.5.",
 		shortDesc: "If an active ally has this Ability, this Pokemon's Speed is 1.5×.",
 	},
+	suctionvortex: {
+		name: "Suction Vortex",
+		desc: "This Pokemon's attacks that make contact gain a 50% chance to trap the target.",
+		shortDesc: "This Pokemon's contact moves gain a 50% chance to trap.",
+	},
 };

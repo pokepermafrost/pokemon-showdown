@@ -6025,5 +6025,21 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		name: "Dogsled",
 		rating: 2,
 		num: 2009,
-	}
+	},
+	suctionvortex: {
+		onModifyMovePriority: -1,
+		onModifyMove(move, source, target) {
+			if (target && this.checkMoveMakesContact(move, source, target, true)) {
+				if (!move.secondaries) move.secondaries = [];
+				move.secondaries.push({
+					chance: 50,
+					volatileStatus: 'trapped',
+				});
+			}
+		},
+		flags: {},
+		name: "Suction Vortex",
+		rating: 4,
+		num: 2010,
+	},
 };

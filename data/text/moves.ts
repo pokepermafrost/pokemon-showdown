@@ -7763,9 +7763,18 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		desc: "Freezes the target.",
 		shortDesc: "Freezes the target.",
 	},
+	greatoldimpact: {
+		name: "Great Old Impact",
+		desc: "If this move is successful, the user must recharge on the following turn and cannot select a move.",
+		shortDesc: "User cannot move next turn.",
+	},
   makeitsnow: {
 		name: "Make It Snow",
 		shortDesc: "Starts Snow. Lowers the user's Sp. Atk by 1. Hits foe(s).",
+	},
+	nightmareblow: {
+		name: "Nightmare Blow",
+		shortDesc: "Damages target based on Sp. Def, not Defense.",
 	},
   plasmaeater: {
 		name: "Plasma Eater",
@@ -7779,5 +7788,9 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		name: "Skewer",
 		desc: "This move is always a critical hit unless the target is under the effect of Lucky Chant or has the Battle Armor or Shell Armor Abilities. This move does not check accuracy.",
 		shortDesc: "Always results in a critical hit; no accuracy check.",
+	},
+	suctiongrip: {
+		name: "Suction Grip",
+		shortDesc: "1.5× damage to trapped foes.",
 	},
 };

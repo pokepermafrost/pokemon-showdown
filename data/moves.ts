@@ -21573,4 +21573,50 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Ice",
 	},
+	suctiongrip: {
+		num: 2011,
+		accuracy: 90,
+		basePower: 70,
+		category: "Physical",
+		name: "Suction Grip",
+		pp: 10,
+		priority: 0,
+		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
+		onBasePower(basePower, source, target) {
+			console.log(target.volatiles);
+			if (target.volatiles['trapped'] || target.volatiles['partiallytrapped']) {
+				return this.chainModify(1.5);
+			}
+		},
+		target: "normal",
+		type: "Psychic",
+	},
+	nightmareblow: {
+		num: 2012,
+		accuracy: 100,
+		basePower: 90,
+		category: "Physical",
+		overrideDefensiveStat: 'spd',
+		name: "Nightmare Blow",
+		pp: 5,
+		priority: 0,
+		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
+		target: "normal",
+		type: "Ghost",
+	},
+	greatoldimpact: {
+		num: 2013,
+		accuracy: 90,
+		basePower: 150,
+		category: "Physical",
+		name: "Great Old Impact",
+		pp: 5,
+		priority: 0,
+		flags: { contact: 1, recharge: 1, protect: 1, mirror: 1, metronome: 1 },
+		self: {
+			volatileStatus: 'mustrecharge',
+		},
+		target: "normal",
+		type: "Ghost",
+	},
 };
