@@ -25,7 +25,6 @@ export const Moves: import('../../../sim/dex-moves').ModdedMoveDataTable = {
   combattorque: { inherit: true, isNonstandard: null },
   confide: { inherit: true, isNonstandard: null },
   confusion: { inherit: true, isNonstandard: null },
-  cut: { inherit: true, isNonstandard: null },
   darkvoid: { inherit: true, isNonstandard: null },
   defendorder: { inherit: true, isNonstandard: null },
   defensecurl: { inherit: true, isNonstandard: null },
@@ -120,7 +119,6 @@ export const Moves: import('../../../sim/dex-moves').ModdedMoveDataTable = {
   retaliate: { inherit: true, isNonstandard: null },
   revelationdance: { inherit: true, isNonstandard: null },
   roaroftime: { inherit: true, isNonstandard: null },
-  rocksmash: { inherit: true, isNonstandard: null },
   rockthrow: { inherit: true, isNonstandard: null },
   rollout: { inherit: true, isNonstandard: null },
   ruination: { inherit: true, isNonstandard: null },
@@ -182,6 +180,7 @@ export const Moves: import('../../../sim/dex-moves').ModdedMoveDataTable = {
   workup: { inherit: true, isNonstandard: null },
 
   // Changed moves
+
   // Court change - support changing black ice
   courtchange: {
     inherit: true,
@@ -360,4 +359,28 @@ export const Moves: import('../../../sim/dex-moves').ModdedMoveDataTable = {
 			return !!this.boost({ atk: 1, spe: 1 }, pokemon, pokemon, null, false, true) || success;
 		},
   },
+	// Rock smash - added back, buffed to 60bp
+	rocksmash: {
+		inherit: true,
+		isNonstandard: null,
+		basePower: 60,
+	},
+	// Cut - added back, changed type to bug and buffed acc to 100
+	cut: {
+		inherit: true,
+		isNonstandard: null,
+		accuracy: 100,
+		type: "Bug",
+	},
+	// Surf - nerfed to 80bp
+	surf: {
+		inherit: true,
+		basePower: 80,
+	},
+	// Rock climb - changed type to rock and buffed acc 90 
+	rockclimb: {
+		inherit: true,
+		accuracy: 90,
+		type: "Rock",
+	},
 }

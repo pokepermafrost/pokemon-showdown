@@ -23,6 +23,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Grass",
       "Fairy"
+    ],
+    "evos": [
+      "Panduneyr"
     ]
   },
   "panduneyr": {
@@ -50,6 +53,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Grass",
       "Fairy"
+    ],
+    "prevo": "Fawnyr",
+    "evos": [
+      "Longdeerbyen"
     ]
   },
   "longdeerbyen": {
@@ -77,7 +84,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Grass",
       "Fairy"
-    ]
+    ],
+    "prevo": "Panduneyr"
   },
   "glimbryo": {
     "num": 2004,
@@ -103,6 +111,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Dragon"
+    ],
+    "evos": [
+      "Kevlisk"
     ]
   },
   "kevlisk": {
@@ -130,6 +141,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Dragon"
+    ],
+    "prevo": "Glimbryo",
+    "evos": [
+      "Dravilisk"
     ]
   },
   "dravilisk": {
@@ -157,7 +172,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Dragon"
-    ]
+    ],
+    "prevo": "Kevlisk"
   },
   "unicalf": {
     "num": 2007,
@@ -183,6 +199,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Water 2"
+    ],
+    "evos": [
+      "Maneepy"
     ]
   },
   "maneepy": {
@@ -210,6 +229,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Water 2"
+    ],
+    "prevo": "Unicalf",
+    "evos": [
+      "Tuskegrace"
     ]
   },
   "tuskegrace": {
@@ -237,7 +260,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Water 2"
-    ]
+    ],
+    "prevo": "Maneepy"
   },
   "arctox": {
     "num": 2010,
@@ -263,6 +287,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 18,
     "eggGroups": [
       "Field"
+    ],
+    "evos": [
+      "Lagopox"
     ]
   },
   "lagopox": {
@@ -290,7 +317,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 49.9,
     "eggGroups": [
       "Field"
-    ]
+    ],
+    "prevo": "Arctox"
   },
   "bundra": {
     "num": 2012,
@@ -316,6 +344,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 20.1,
     "eggGroups": [
       "Amorphous"
+    ],
+    "evos": [
+      "Spectare"
     ]
   },
   "spectare": {
@@ -343,7 +374,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 42,
     "eggGroups": [
       "Amorphous"
-    ]
+    ],
+    "prevo": "Bundra"
   },
   "pawnd": {
     "num": 2014,
@@ -371,6 +403,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Water 1",
       "Flying"
+    ],
+    "evos": [
+      "Quaxelot"
     ]
   },
   "quaxelot": {
@@ -399,6 +434,11 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Water 1",
       "Flying"
+    ],
+    "prevo": "Pawnd",
+    "evos": [
+      "Majeider",
+      "Majeider-F"
     ]
   },
   "majeider": {
@@ -429,6 +469,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Water 1",
       "Flying"
     ],
+    "prevo": "Quaxelot",
     "baseForme": "M"
   },
   "majeiderf": {
@@ -459,6 +500,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Water 1",
       "Flying"
     ],
+    "prevo": "Quaxelot",
     "baseSpecies": "Majeider",
     "forme": "F"
   },
@@ -485,6 +527,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 8,
     "eggGroups": [
       "Bug"
+    ],
+    "evos": [
+      "Stalacmite"
     ]
   },
   "cryosectrevealed": {
@@ -538,7 +583,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 29,
     "eggGroups": [
       "Bug"
-    ]
+    ],
+    "prevo": "Cryosect"
   },
   "stalacmiterevealed": {
     "num": 2018,
@@ -649,6 +695,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 4,
     "eggGroups": [
       "Bug"
+    ],
+    "evos": [
+      "Plasmite"
     ]
   },
   "plasmite": {
@@ -675,7 +724,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 8,
     "eggGroups": [
       "Bug"
-    ]
+    ],
+    "prevo": "Hemasect"
   },
   "plasmitemega": {
     "num": 2020,
@@ -729,6 +779,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 2,
     "eggGroups": [
       "Bug"
+    ],
+    "evos": [
+      "Thermmite"
     ]
   },
   "thermmite": {
@@ -755,7 +808,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 49,
     "eggGroups": [
       "Bug"
-    ]
+    ],
+    "prevo": "Pyrosect"
   },
   "thermmitemega": {
     "num": 2022,
@@ -808,6 +862,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 1,
     "eggGroups": [
       "No Eggs"
+    ],
+    "evos": [
+      "Voletage"
     ]
   },
   "voletage": {
@@ -835,6 +892,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Mineral"
+    ],
+    "prevo": "Volar",
+    "evos": [
+      "Voletorb"
     ]
   },
   "voletorb": {
@@ -862,7 +923,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Mineral"
-    ]
+    ],
+    "prevo": "Voletage"
   },
   "voletorbmega": {
     "num": 2025,
@@ -917,6 +979,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Monster"
+    ],
+    "evos": [
+      "Terribawr"
     ]
   },
   "terribawr": {
@@ -944,7 +1009,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Monster"
-    ]
+    ],
+    "prevo": "Bawr"
   },
   "terribawrmega": {
     "num": 2027,
@@ -998,6 +1064,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Grass",
       "Fairy"
+    ],
+    "evos": [
+      "Overkrone"
     ]
   },
   "overkrone": {
@@ -1024,7 +1093,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Grass",
       "Fairy"
-    ]
+    ],
+    "prevo": "Baberry"
   },
   "pebboal": {
     "num": 2030,
@@ -1050,6 +1120,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 20,
     "eggGroups": [
       "Mineral"
+    ],
+    "evos": [
+      "Geoggernaut"
     ]
   },
   "geoggernaut": {
@@ -1077,6 +1150,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Mineral",
       "Human-Like"
+    ],
+    "prevo": "Pebboal",
+    "evos": [
+      "Kullwark"
     ]
   },
   "kullwark": {
@@ -1104,7 +1181,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Mineral",
       "Human-Like"
-    ]
+    ],
+    "prevo": "Geoggernaut"
   },
   "silipup": {
     "num": 2033,
@@ -1130,6 +1208,12 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Mineral"
+    ],
+    "evos": [
+      "Vermarund",
+      "Carnelund",
+      "Moriund",
+      "Amethund"
     ]
   },
   "vermarund": {
@@ -1157,7 +1241,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Mineral"
-    ]
+    ],
+    "prevo": "Silipup"
   },
   "carnelund": {
     "num": 2035,
@@ -1184,7 +1269,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Mineral"
-    ]
+    ],
+    "prevo": "Silipup"
   },
   "moriund": {
     "num": 2036,
@@ -1211,7 +1297,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Mineral"
-    ]
+    ],
+    "prevo": "Silipup"
   },
   "amethund": {
     "num": 2037,
@@ -1238,7 +1325,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Field",
       "Mineral"
-    ]
+    ],
+    "prevo": "Silipup"
   },
   "tamuffin": {
     "num": 2038,
@@ -1265,6 +1353,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Water 1",
       "Flying"
+    ],
+    "evos": [
+      "Pufflend"
     ]
   },
   "pufflend": {
@@ -1292,7 +1383,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Water 1",
       "Flying"
-    ]
+    ],
+    "prevo": "Tamuffin"
   },
   "alegury": {
     "num": 2040,
@@ -1344,7 +1436,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 1,
     "eggGroups": [
       "Water 2"
-    ]
+    ],
+    "prevo": "Alegury"
   },
   "helkkall": {
     "num": 2042,
@@ -1371,7 +1464,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Water 2",
       "Monster"
-    ]
+    ],
+    "prevo": "Alegury"
   },
   "fishnack": {
     "num": 2043,
