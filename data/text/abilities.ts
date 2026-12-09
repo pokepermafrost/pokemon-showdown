@@ -2382,7 +2382,29 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	seefood: {
 		name: "See Food",
-		shortDesc: "Knocking out this Pokémon gives an omniboost.",
+		shortDesc: "See See Food (Stock), See Food (Chips), or See Food (Soup).",
+		
+		start: "The battlers look hungrily at {POKEMON}!",
+		activate: "  {POKEMON} was boosted by the delicious meal!"
+	},
+	seefoodstock: {
+		name: "See Food (Stock)",
+		shortDesc: "Knocking out this Pokémon raises attacker's Atk and Def by 2.",
+
+		start: "The battlers look hungrily at {POKEMON}!",
+		activate: "  {POKEMON} was boosted by the delicious meal!"
+	},
+	seefoodchips: {
+		name: "See Food (Chips)",
+		shortDesc: "Knocking out this Pokémon raises attacker's Spe by 2.",
+
+		start: "The battlers look hungrily at {POKEMON}!",
+		activate: "  {POKEMON} was boosted by the delicious meal!"
+	},
+	seefoodsoup: {
+		name: "See Food (Soup)",
+		shortDesc: "Knocking out this Pokémon raises attacker's SpA and SpD by 2.",
+
 		start: "The battlers look hungrily at {POKEMON}!",
 		activate: "  {POKEMON} was boosted by the delicious meal!"
 	},

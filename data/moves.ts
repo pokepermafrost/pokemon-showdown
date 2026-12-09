@@ -21479,7 +21479,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		},
 		weather: "snowscape",
 		target: "allAdjacentFoes",
-		type: "Flying",
+		type: "Ice",
 		contestType: "Beautiful",
 	},
 	frostnip: {

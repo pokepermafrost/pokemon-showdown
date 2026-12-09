@@ -5994,23 +5994,56 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		rating: 4,
 		num: 2007,
 	},
-	seefood: {
+	seefoodstock: {
 		onSwitchInPriority: 1,
 		onStart(pokemon) {
-			this.add('-ability', pokemon, 'See Food');
+			this.add('-ability', pokemon, 'See Food (Stock)');
 		},
 		onDamagingHitOrder: 1,
 		onDamagingHit(damage, target, source, move) {
 			if (!target.hp) {
-				// TODO(permafrost): This says "Killer's See Food which isn't quite right."
-				this.add('-activate', source, 'ability: See Food');
-				this.boost({ atk: 2, spa: 2, spe: 2, def: 2, spd: 2 }, source, source, null, true);
+				this.add('-activate', source, 'ability: See Food (Stock)');
+				this.boost({ atk: 2, def: 2 }, source, source, null, true);
 			}
 		},
 		flags: {},
-		name: "See Food",
+		name: "See Food (Stock)",
 		rating: 2,
 		num: 2008,
+	},
+	seefoodchips: {
+		onSwitchInPriority: 1,
+		onStart(pokemon) {
+			this.add('-ability', pokemon, 'See Food (Chips)');
+		},
+		onDamagingHitOrder: 1,
+		onDamagingHit(damage, target, source, move) {
+			if (!target.hp) {
+				this.add('-activate', source, 'ability: See Food (Chips)');
+				this.boost({ spe: 2 }, source, source, null, true);
+			}
+		},
+		flags: {},
+		name: "See Food (Chips)",
+		rating: 2,
+		num: 2009,
+	},
+	seefoodsoup: {
+		onSwitchInPriority: 1,
+		onStart(pokemon) {
+			this.add('-ability', pokemon, 'See Food (Soup)');
+		},
+		onDamagingHitOrder: 1,
+		onDamagingHit(damage, target, source, move) {
+			if (!target.hp) {
+				this.add('-activate', source, 'ability: See Food (Soup)');
+				this.boost({ spa: 2, spd: 2 }, source, source, null, true);
+			}
+		},
+		flags: {},
+		name: "See Food (Soup)",
+		rating: 2,
+		num: 2010,
 	},
 	dogsled: {
 		onModifySpePriority: 5,
@@ -6024,7 +6057,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		flags: {},
 		name: "Dogsled",
 		rating: 2,
-		num: 2009,
+		num: 2011,
 	},
 	suctionvortex: {
 		onModifyMovePriority: -1,
@@ -6040,6 +6073,6 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		flags: {},
 		name: "Suction Vortex",
 		rating: 4,
-		num: 2010,
+		num: 2012,
 	},
 };

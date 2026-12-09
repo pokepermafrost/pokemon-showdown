@@ -1410,6 +1410,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 1,
     "eggGroups": [
       "Water 2"
+    ],
+    "evos": [
+      "Aquwolf",
+      "Helkkall"
     ]
   },
   "aquwolf": {
@@ -1476,7 +1480,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Normal"
     ],
     "abilities": {
-      "0": "See Food"
+      "0": "See Food (Stock)"
     },
     "baseStats": {
       "hp": 75,
@@ -1484,7 +1488,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "def": 40,
       "spa": 10,
       "spd": 40,
-      "spe": 135
+      "spe": 115
     },
     "heightm": 1,
     "weightkg": 1,
@@ -1502,7 +1506,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Normal"
     ],
     "abilities": {
-      "0": "See Food"
+      "0": "See Food (Chips)"
     },
     "baseStats": {
       "hp": 75,
@@ -1510,7 +1514,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "def": 40,
       "spa": 10,
       "spd": 40,
-      "spe": 135
+      "spe": 115
     },
     "heightm": 1,
     "weightkg": 1,
@@ -1529,7 +1533,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Normal"
     ],
     "abilities": {
-      "0": "See Food"
+      "0": "See Food (Soup)"
     },
     "baseStats": {
       "hp": 75,
@@ -1537,7 +1541,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "def": 40,
       "spa": 10,
       "spd": 40,
-      "spe": 135
+      "spe": 115
     },
     "heightm": 1,
     "weightkg": 1,
