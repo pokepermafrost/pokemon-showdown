@@ -5551,7 +5551,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "alientardigrade": {
+  "ebeguardian": {
     "learnset": {
       "bubble": [
         "9L1"
@@ -5658,7 +5658,136 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "alienkingcrab": {
+  "muskox": {
+    "learnset": {
+      "tackle": [
+        "9L1"
+      ],
+      "defensecurl": [
+        "9L1"
+      ],
+      "lick": [
+        "9L1"
+      ],
+      "growl": [
+        "9L4"
+      ],
+      "payback": [
+        "9L10"
+      ],
+      "headbutt": [
+        "9L14"
+      ],
+      "mist": [
+        "9L18"
+      ],
+      "bulldoze": [
+        "9L20",
+        "9M"
+      ],
+      "slam": [
+        "9L24"
+      ],
+      "roar": [
+        "9L27",
+        "9M"
+      ],
+      "takedown": [
+        "9L30"
+      ],
+      "beatup": [
+        "9L32"
+      ],
+      "cottonguard": [
+        "9L36"
+      ],
+      "highhorsepower": [
+        "9L40"
+      ],
+      "rest": [
+        "9L43",
+        "9M"
+      ],
+      "hypervoice": [
+        "9L47",
+        "9M"
+      ],
+      "thrash": [
+        "9L51"
+      ],
+      "headlongrush": [
+        "9L60"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "lowkick": [
+        "9M"
+      ],
+      "facade": [
+        "9M"
+      ],
+      "snarl": [
+        "9M"
+      ],
+      "zenheadbutt": [
+        "9M"
+      ],
+      "bulkup": [
+        "9M"
+      ],
+      "bodyslam": [
+        "9M"
+      ],
+      "stompingtantrum": [
+        "9M"
+      ],
+      "bodypress": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M",
+        "9M"
+      ],
+      "earthpower": [
+        "9M"
+      ],
+      "muddywater": [
+        "9M"
+      ],
+      "sludgebomb": [
+        "9M"
+      ],
+      "earthquake": [
+        "9M"
+      ],
+      "gigaimpact": [
+        "9M"
+      ],
+      "focusblast": [
+        "9M"
+      ],
+      "strength": [
+        "9M"
+      ],
+      "rockclimb": [
+        "9M"
+      ],
+      "rocksmash": [
+        "9M"
+      ],
+      "doubleedge": [
+        "9T"
+      ],
+      "wildcharge": [
+        "9T"
+      ],
+      "moonblast": [
+        "9E"
+      ]
+    }
+  },
+  "ebeoverlord": {
     "learnset": {
       "metalclaw": [
         "9L1"

@@ -219,7 +219,7 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "OU",
     "doublesTier": "DOU"
   },
-  "alientardigrade": {
+  "ebeguardian": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
@@ -231,7 +231,7 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "UU",
     "doublesTier": "DUU"
   },
-  "clamalien": {
+  "ebesentinel": {
     "tier": "UU",
     "doublesTier": "DUU"
   },
@@ -247,7 +247,7 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "UU",
     "doublesTier": "DUU"
   },
-  "alienkingcrab": {
+  "ebeoverlord": {
     "tier": "OU",
     "doublesTier": "DOU"
   },

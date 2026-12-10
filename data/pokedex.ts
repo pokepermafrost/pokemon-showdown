@@ -1580,10 +1580,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Fairy"
     ]
   },
-  "alientardigrade": {
+  "ebeguardian": {
     "num": 2045,
     "gen": 9,
-    "name": "Alien Tardigrade",
+    "name": "EBE-Guardian",
     "types": [
       "Bug",
       "Water"
@@ -1608,10 +1608,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Amorphous"
     ]
   },
-  "alienkingcrab": {
+  "ebeoverlord": {
     "num": 2051,
     "gen": 9,
-    "name": "Alien King Crab",
+    "name": "EBE-Overlord",
     "types": [
       "Bug",
       "Steel"
