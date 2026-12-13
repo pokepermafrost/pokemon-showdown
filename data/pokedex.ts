@@ -1589,16 +1589,14 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Water"
     ],
     "abilities": {
-      "0": "Unaware",
-      "1": "Damp",
-      "H": "Water Bubble"
+      "0": "Wonder Guard"
     },
     "baseStats": {
-      "hp": 80,
-      "atk": 55,
-      "def": 135,
-      "spa": 55,
-      "spd": 135,
+      "hp": 1,
+      "atk": 90,
+      "def": 10,
+      "spa": 100,
+      "spd": 10,
       "spe": 10
     },
     "heightm": 1,
@@ -1606,7 +1604,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Water 3",
       "Amorphous"
-    ]
+    ],
+    "maxHP": 1
   },
   "ebeoverlord": {
     "num": 2051,

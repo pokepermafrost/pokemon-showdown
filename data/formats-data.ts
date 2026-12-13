@@ -232,8 +232,8 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "doublesTier": "DUU"
   },
   "ebesentinel": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "OU",
+    "doublesTier": "DOU"
   },
   "muskox": {
     "tier": "UU",

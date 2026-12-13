@@ -5556,13 +5556,13 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "bubble": [
         "9L1"
       ],
-      "minimize": [
+      "strugglebug": [
         "9L6"
       ],
-      "lifedew": [
+      "yawn": [
         "9L9"
       ],
-      "strugglebug": [
+      "silverwind": [
         "9L12"
       ],
       "aquajet": [
@@ -5574,30 +5574,27 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "bubblebeam": [
         "9L22"
       ],
-      "rest": [
+      "curse": [
         "9L25",
+        "9T"
+      ],
+      "calmmind": [
+        "9L32",
         "9M"
       ],
-      "powersplit": [
-        "9L30"
-      ],
-      "guardsplit": [
-        "9L30"
+      "lunge": [
+        "9L38"
       ],
       "hydropump": [
-        "9L38",
+        "9L45",
         "9M"
-      ],
-      "powertrick": [
-        "9L45"
       ],
       "trickroom": [
         "9L50",
         "9M"
       ],
-      "painsplit": [
-        "9L55",
-        "9M"
+      "allyswitch": [
+        "9L55"
       ],
       "protect": [
         "9M"
@@ -5614,25 +5611,13 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "uturn": [
         "9M"
       ],
-      "reflect": [
-        "9M"
-      ],
-      "lightscreen": [
-        "9M"
-      ],
-      "thunderwave": [
+      "toxic": [
         "9M"
       ],
       "taunt": [
         "9M"
       ],
-      "bodypress": [
-        "9M"
-      ],
       "eerieimpulse": [
-        "9M"
-      ],
-      "substitute": [
         "9M"
       ],
       "helpinghand": [
@@ -5653,8 +5638,200 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "strength": [
         "9M"
       ],
-      "lunge": [
+      "skittersmack": [
+        "9T"
+      ],
+      "healpulse": [
         "9E"
+      ]
+    }
+  },
+  "clam1": {
+    "learnset": {
+      "clamp": [
+        "9L1"
+      ],
+      "withdraw": [
+        "9L1"
+      ],
+      "watergun": [
+        "9L5"
+      ],
+      "rockthrow": [
+        "9L7"
+      ],
+      "aquaring": [
+        "9L10"
+      ],
+      "bite": [
+        "9L12"
+      ],
+      "protect": [
+        "9L15"
+      ],
+      "stockpile": [
+        "9L18"
+      ],
+      "spitup": [
+        "9L18"
+      ],
+      "swallow": [
+        "9L18"
+      ],
+      "jawlock": [
+        "9L21"
+      ],
+      "razorshell": [
+        "9L25"
+      ],
+      "shoreup": [
+        "9L30"
+      ],
+      "painsplit": [
+        "9L35"
+      ]
+    }
+  },
+  "clam2": {
+    "learnset": {
+      "acidarmor": [
+        "9L1"
+      ],
+      "sludge": [
+        "9L1"
+      ],
+      "clamp": [
+        "9L1"
+      ],
+      "withdraw": [
+        "9L1"
+      ],
+      "watergun": [
+        "9L5"
+      ],
+      "rockthrow": [
+        "9L7"
+      ],
+      "aquaring": [
+        "9L10"
+      ],
+      "bite": [
+        "9L12"
+      ],
+      "protect": [
+        "9L15"
+      ],
+      "stockpile": [
+        "9L18"
+      ],
+      "spitup": [
+        "9L18"
+      ],
+      "swallow": [
+        "9L18"
+      ],
+      "jawlock": [
+        "9L21"
+      ],
+      "razorshell": [
+        "9L25"
+      ],
+      "shoreup": [
+        "9L30"
+      ],
+      "painsplit": [
+        "9L35"
+      ],
+      "gunkshot": [
+        "9L38"
+      ]
+    }
+  },
+  "ebesentinel": {
+    "learnset": {
+      "shellsmash": [
+        "9L1"
+      ],
+      "stomp": [
+        "9L1"
+      ],
+      "meanlook": [
+        "9L1"
+      ],
+      "sludge": [
+        "9L1"
+      ],
+      "clamp": [
+        "9L1"
+      ],
+      "withdraw": [
+        "9L1"
+      ],
+      "watergun": [
+        "9L5"
+      ],
+      "rockthrow": [
+        "9L7"
+      ],
+      "aquaring": [
+        "9L10"
+      ],
+      "bite": [
+        "9L12"
+      ],
+      "protect": [
+        "9L15"
+      ],
+      "stockpile": [
+        "9L18"
+      ],
+      "spitup": [
+        "9L18"
+      ],
+      "swallow": [
+        "9L18"
+      ],
+      "jawlock": [
+        "9L21"
+      ],
+      "razorshell": [
+        "9L25"
+      ],
+      "shoreup": [
+        "9L30"
+      ],
+      "painsplit": [
+        "9L35"
+      ],
+      "gunkshot": [
+        "9L38"
+      ],
+      "bodyslam": [
+        "9L40"
+      ],
+      "earthpower": [
+        "9L42"
+      ],
+      "curse": [
+        "9L47"
+      ],
+      "sludgewave": [
+        "9L50"
+      ],
+      "landswrath": [
+        "9L55"
+      ],
+      "hypnosis": [
+        "9L60"
+      ],
+      "superpower": [
+        "9L62"
+      ],
+      "meteorbeam": [
+        "9L65"
+      ],
+      "fissure": [
+        "9L70"
       ]
     }
   },
