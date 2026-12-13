@@ -7793,4 +7793,12 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		name: "Suction Grip",
 		shortDesc: "1.5× damage to trapped foes.",
 	},
+	warhorn: {
+		name: "War Horn",
+		desc: "The user takes 1/4 of its maximum HP, rounded up, and switches out, passing +1 Atk to the switched-in Pokémon.",
+		shortDesc: "User takes 1/4 its max HP to pass +1 Atk.",
+
+		alreadyStarted: "#substitute",
+		fail: "#substitute",
+	},
 };

@@ -21618,4 +21618,53 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Ghost",
 	},
+	warhorn: {
+		num: 2014,
+		accuracy: 100,
+		basePower: 0,
+		category: "Status",
+		name: "War Horn",
+		pp: 10,
+		priority: 0,
+		flags: {},
+		volatileStatus: 'warhorn',
+		onTryHit(source) {
+			if (!this.canSwitch(source.side) || source.volatiles['commanded']) {
+				this.add('-fail', source);
+				return this.NOT_FAIL;
+			}
+			if (source.volatiles['substitute']) {
+				this.add('-fail', source, 'move: War Horn');
+				return this.NOT_FAIL;
+			}
+			if (source.hp <= Math.ceil(source.maxhp / 4)) {
+				this.add('-fail', source, 'move: War Horn', '[weak]');
+				return this.NOT_FAIL;
+			}
+		},
+		onHit(target) {
+			this.directDamage(Math.ceil(target.maxhp / 4));
+		},
+		self: {
+			onHit(source) {
+				source.skipPursuit = true;
+			},
+		},
+		condition: {
+			onSwitchInPriority: 1,
+			onSwitchIn(target) {
+				this.singleEvent('Swap', this.effect, this.effectState, target);
+			},
+			onSwap(target) {
+				if (!target.fainted) {
+					this.boost({ atk: 1 }, target, target, this.effect);
+					target.side.removeSlotCondition(target, 'warhorn');
+				}
+			},
+		},
+		selfSwitch: true,
+		slotCondition: "warhorn",
+		target: "self",
+		type: "Steel",
+	}
 };
