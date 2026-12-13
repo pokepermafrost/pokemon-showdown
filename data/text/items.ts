@@ -2659,4 +2659,19 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		shortDesc:
 			"If held by a Thermmite, this item allows it to Mega Evolve in battle.",
 	},
+	terribawrite: {
+		name: "Terribawrite",
+		shortDesc:
+			"If held by a Terribawr, this item allows it to Mega Evolve in battle.",
+	},
+	muskoatite: {
+		name: "Muskoatite",
+		shortDesc:
+			"If held by a Muskoat, this item allows it to Mega Evolve in battle.",
+	},
+	drakkar3ite: {
+		name: "Drakkar 3ite",
+		shortDesc:
+			"If held by a Drakkar 3, this item allows it to Mega Evolve in battle.",
+	},
 };

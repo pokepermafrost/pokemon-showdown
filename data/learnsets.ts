@@ -5835,7 +5835,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "muskox": {
+  "muskoat": {
     "learnset": {
       "tackle": [
         "9L1"
@@ -5843,10 +5843,10 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "defensecurl": [
         "9L1"
       ],
-      "lick": [
+      "growl": [
         "9L1"
       ],
-      "growl": [
+      "sing": [
         "9L4"
       ],
       "payback": [
@@ -5944,6 +5944,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "focusblast": [
         "9M"
       ],
+      "psychicnoise": [
+        "9M"
+      ],
       "strength": [
         "9M"
       ],
@@ -5960,6 +5963,471 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9T"
       ],
       "moonblast": [
+        "9E"
+      ]
+    }
+  },
+  "drakkar1": {
+    "learnset": {
+      "tackle": [
+        "9L1"
+      ],
+      "withdraw": [
+        "9L1"
+      ],
+      "whirlpool": [
+        "9L1"
+      ],
+      "metalclaw": [
+        "9L5"
+      ],
+      "watergun": [
+        "9L8"
+      ],
+      "honeclaws": [
+        "9L13"
+      ],
+      "metalsound": [
+        "9L18"
+      ],
+      "breakingswipe": [
+        "9L23"
+      ],
+      "aquacutter": [
+        "9L26"
+      ],
+      "dragonbreath": [
+        "9L29"
+      ],
+      "irondefense": [
+        "9L33",
+        "9M"
+      ],
+      "dragonclaw": [
+        "9L35",
+        "9M"
+      ],
+      "focusenergy": [
+        "9L38"
+      ],
+      "waterpulse": [
+        "9L40",
+        "9M"
+      ],
+      "warhorn": [
+        "9L43"
+      ],
+      "tailwind": [
+        "9L46",
+        "9M"
+      ],
+      "anchorshot": [
+        "9L50"
+      ],
+      "hurricane": [
+        "9L55",
+        "9M"
+      ],
+      "hydropump": [
+        "9L60",
+        "9M"
+      ],
+      "wavecrash": [
+        "9L70",
+        "9T"
+      ],
+      "waterspout": [
+        "9L75"
+      ],
+      "agility": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "chillingwater": [
+        "9M"
+      ],
+      "dragontail": [
+        "9M"
+      ],
+      "raindance": [
+        "9M"
+      ],
+      "bodyslam": [
+        "9M"
+      ],
+      "stompingtantrum": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "swordsdance": [
+        "9M"
+      ],
+      "bodypress": [
+        "9M"
+      ],
+      "flashcannon": [
+        "9M"
+      ],
+      "ironhead": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "liquidation": [
+        "9M"
+      ],
+      "dragonpulse": [
+        "9M"
+      ],
+      "heavyslam": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "thunderbolt": [
+        "9M"
+      ],
+      "thunder": [
+        "9M"
+      ],
+      "weatherball": [
+        "9M"
+      ],
+      "muddywater": [
+        "9M"
+      ],
+      "dragoncheer": [
+        "9M"
+      ],
+      "dracometeor": [
+        "9T"
+      ],
+      "steelbeam": [
+        "9T"
+      ],
+      "doubleedge": [
+        "9T"
+      ],
+      "wideguard": [
+        "9E"
+      ]
+    }
+  },
+  "drakkar2": {
+    "learnset": {
+      "tackle": [
+        "9L1"
+      ],
+      "withdraw": [
+        "9L1"
+      ],
+      "whirlpool": [
+        "9L1"
+      ],
+      "metalclaw": [
+        "9L5"
+      ],
+      "watergun": [
+        "9L8"
+      ],
+      "honeclaws": [
+        "9L13"
+      ],
+      "metalsound": [
+        "9L18"
+      ],
+      "breakingswipe": [
+        "9L23"
+      ],
+      "aquacutter": [
+        "9L26"
+      ],
+      "dragonbreath": [
+        "9L29"
+      ],
+      "irondefense": [
+        "9L35",
+        "9M"
+      ],
+      "dragonclaw": [
+        "9L38",
+        "9M"
+      ],
+      "focusenergy": [
+        "9L41"
+      ],
+      "waterpulse": [
+        "9L43",
+        "9M"
+      ],
+      "warhorn": [
+        "9L46"
+      ],
+      "tailwind": [
+        "9L48",
+        "9M"
+      ],
+      "anchorshot": [
+        "9L51"
+      ],
+      "hurricane": [
+        "9L58",
+        "9M"
+      ],
+      "hydropump": [
+        "9L62",
+        "9M"
+      ],
+      "wavecrash": [
+        "9L74",
+        "9T"
+      ],
+      "waterspout": [
+        "9L79"
+      ],
+      "agility": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "chillingwater": [
+        "9M"
+      ],
+      "dragontail": [
+        "9M"
+      ],
+      "raindance": [
+        "9M"
+      ],
+      "bodyslam": [
+        "9M"
+      ],
+      "stompingtantrum": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "swordsdance": [
+        "9M"
+      ],
+      "bodypress": [
+        "9M"
+      ],
+      "flashcannon": [
+        "9M"
+      ],
+      "ironhead": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "liquidation": [
+        "9M"
+      ],
+      "dragonpulse": [
+        "9M"
+      ],
+      "heavyslam": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "thunderbolt": [
+        "9M"
+      ],
+      "thunder": [
+        "9M"
+      ],
+      "weatherball": [
+        "9M"
+      ],
+      "muddywater": [
+        "9M"
+      ],
+      "dragoncheer": [
+        "9M"
+      ],
+      "dracometeor": [
+        "9T"
+      ],
+      "steelbeam": [
+        "9T"
+      ],
+      "doubleedge": [
+        "9T"
+      ],
+      "wideguard": [
+        "9E"
+      ]
+    }
+  },
+  "drakkar3": {
+    "learnset": {
+      "tackle": [
+        "9L1"
+      ],
+      "withdraw": [
+        "9L1"
+      ],
+      "whirlpool": [
+        "9L1"
+      ],
+      "metalclaw": [
+        "9L5"
+      ],
+      "watergun": [
+        "9L8"
+      ],
+      "honeclaws": [
+        "9L13"
+      ],
+      "metalsound": [
+        "9L18"
+      ],
+      "breakingswipe": [
+        "9L23"
+      ],
+      "aquacutter": [
+        "9L26"
+      ],
+      "dragonbreath": [
+        "9L29"
+      ],
+      "irondefense": [
+        "9L35",
+        "9M"
+      ],
+      "dragonclaw": [
+        "9L38",
+        "9M"
+      ],
+      "focusenergy": [
+        "9L41"
+      ],
+      "waterpulse": [
+        "9L43",
+        "9M"
+      ],
+      "warhorn": [
+        "9L46"
+      ],
+      "tailwind": [
+        "9L48",
+        "9M"
+      ],
+      "anchorshot": [
+        "9L55"
+      ],
+      "hurricane": [
+        "9L61",
+        "9M"
+      ],
+      "hydropump": [
+        "9L65",
+        "9M"
+      ],
+      "wavecrash": [
+        "9L78",
+        "9T"
+      ],
+      "waterspout": [
+        "9L82"
+      ],
+      "agility": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "chillingwater": [
+        "9M"
+      ],
+      "dragontail": [
+        "9M"
+      ],
+      "raindance": [
+        "9M"
+      ],
+      "bodyslam": [
+        "9M"
+      ],
+      "stompingtantrum": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "swordsdance": [
+        "9M"
+      ],
+      "bodypress": [
+        "9M"
+      ],
+      "flashcannon": [
+        "9M"
+      ],
+      "ironhead": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "liquidation": [
+        "9M"
+      ],
+      "dragonpulse": [
+        "9M"
+      ],
+      "heavyslam": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "thunderbolt": [
+        "9M"
+      ],
+      "thunder": [
+        "9M"
+      ],
+      "weatherball": [
+        "9M"
+      ],
+      "muddywater": [
+        "9M"
+      ],
+      "dragoncheer": [
+        "9M"
+      ],
+      "dracometeor": [
+        "9T"
+      ],
+      "steelbeam": [
+        "9T"
+      ],
+      "doubleedge": [
+        "9T"
+      ],
+      "wideguard": [
         "9E"
       ]
     }

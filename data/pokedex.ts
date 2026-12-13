@@ -858,8 +858,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "spd": 25,
       "spe": 70
     },
-    "heightm": 1,
-    "weightkg": 1,
+    "heightm": 0.2,
+    "weightkg": 4,
     "eggGroups": [
       "No Eggs"
     ],
@@ -887,8 +887,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "spd": 45,
       "spe": 95
     },
-    "heightm": 1,
-    "weightkg": 1,
+    "heightm": 0.7,
+    "weightkg": 7,
     "eggGroups": [
       "Field",
       "Mineral"
@@ -918,8 +918,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "spd": 63,
       "spe": 125
     },
-    "heightm": 1,
-    "weightkg": 1,
+    "heightm": 0.9,
+    "weightkg": 40,
     "eggGroups": [
       "Field",
       "Mineral"
@@ -945,8 +945,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "spd": 75,
       "spe": 140
     },
-    "heightm": 1,
-    "weightkg": 1,
+    "heightm": 0.9,
+    "weightkg": 40,
     "eggGroups": [
       "Field",
       "Mineral"
@@ -1607,8 +1607,260 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     ],
     "maxHP": 1
   },
-  "ebeoverlord": {
+  "clam1": {
+    "num": 2046,
+    "gen": 9,
+    "name": "Clam 1",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "abilities": {
+      "0": "Solid Rock",
+      "H": "Shell Armor"
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 60,
+      "def": 100,
+      "spa": 20,
+      "spd": 50,
+      "spe": 20
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Mineral"
+    ]
+  },
+  "clam2": {
+    "num": 2047,
+    "gen": 9,
+    "name": "Clam 2",
+    "types": [
+      "Rock",
+      "Water"
+    ],
+    "abilities": {
+      "0": "Solid Rock",
+      "H": "Shell Armor"
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 60,
+      "def": 160,
+      "spa": 60,
+      "spd": 90,
+      "spe": 40
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Mineral"
+    ]
+  },
+  "ebesentinel": {
+    "num": 2048,
+    "gen": 9,
+    "name": "EBE-Sentinel",
+    "types": [
+      "Rock",
+      "Poison"
+    ],
+    "abilities": {
+      "0": "Solid Rock",
+      "H": "Gooey"
+    },
+    "baseStats": {
+      "hp": 100,
+      "atk": 110,
+      "def": 110,
+      "spa": 90,
+      "spd": 70,
+      "spe": 60
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Mineral",
+      "Amorphous"
+    ]
+  },
+  "muskoat": {
+    "num": 2049,
+    "gen": 9,
+    "name": "Muskoat",
+    "types": [
+      "Ground",
+      "Normal"
+    ],
+    "abilities": {
+      "0": "Rivalry",
+      "1": "Fur Coat",
+      "H": "Friend Guard"
+    },
+    "baseStats": {
+      "hp": 85,
+      "atk": 105,
+      "def": 95,
+      "spa": 90,
+      "spd": 105,
+      "spe": 20
+    },
+    "heightm": 1.8,
+    "weightkg": 250,
+    "eggGroups": [
+      "Field"
+    ]
+  },
+  "muskoatmega": {
+    "num": 2049,
+    "gen": 9,
+    "name": "Muskoat-Mega",
+    "types": [
+      "Ground",
+      "Normal"
+    ],
+    "abilities": {
+      "0": "Sheer Force"
+    },
+    "baseStats": {
+      "hp": 85,
+      "atk": 120,
+      "def": 110,
+      "spa": 135,
+      "spd": 130,
+      "spe": 20
+    },
+    "heightm": 1.8,
+    "weightkg": 250,
+    "eggGroups": [
+      "Field"
+    ],
+    "baseSpecies": "Muskoat",
+    "forme": "Mega",
+    "requiredItem": "Muskoatite"
+  },
+  "drakkar1": {
+    "num": 2050,
+    "gen": 9,
+    "name": "Drakkar 1",
+    "types": [
+      "Water",
+      "Dragon"
+    ],
+    "abilities": {
+      "0": "Wind Rider",
+      "H": "Steely Spirit"
+    },
+    "baseStats": {
+      "hp": 45,
+      "atk": 65,
+      "def": 35,
+      "spa": 55,
+      "spd": 45,
+      "spe": 55
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Water 1",
+      "Mineral"
+    ],
+    "evos": [
+      "Drakkar 2"
+    ]
+  },
+  "drakkar2": {
     "num": 2051,
+    "gen": 9,
+    "name": "Drakkar 2",
+    "types": [
+      "Water",
+      "Dragon"
+    ],
+    "abilities": {
+      "0": "Wind Rider",
+      "H": "Steely Spirit"
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 90,
+      "def": 55,
+      "spa": 75,
+      "spd": 65,
+      "spe": 60
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Water 1",
+      "Mineral"
+    ],
+    "prevo": "Drakkar 1",
+    "evos": [
+      "Drakkar 3"
+    ]
+  },
+  "drakkar3": {
+    "num": 2052,
+    "gen": 9,
+    "name": "Drakkar 3",
+    "types": [
+      "Water",
+      "Dragon"
+    ],
+    "abilities": {
+      "0": "Wind Rider",
+      "H": "Steely Spirit"
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 130,
+      "def": 85,
+      "spa": 120,
+      "spd": 105,
+      "spe": 70
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Water 1",
+      "Mineral"
+    ],
+    "prevo": "Drakkar 2"
+  },
+  "drakkar3mega": {
+    "num": 2052,
+    "gen": 9,
+    "name": "Drakkar 3-Mega",
+    "types": [
+      "Water",
+      "Dragon"
+    ],
+    "abilities": {
+      "0": "Drizzle"
+    },
+    "baseStats": {
+      "hp": 90,
+      "atk": 145,
+      "def": 80,
+      "spa": 180,
+      "spd": 105,
+      "spe": 100
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Water 1",
+      "Mineral"
+    ],
+    "baseSpecies": "Drakkar 3",
+    "forme": "Mega",
+    "requiredItem": "Drakkar 3ite"
+  },
+  "ebeoverlord": {
+    "num": 2054,
     "gen": 9,
     "name": "EBE-Overlord",
     "types": [
@@ -1635,7 +1887,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     ]
   },
   "cthulfin": {
-    "num": 2053,
+    "num": 2056,
     "gen": 9,
     "name": "Cthulfin",
     "types": [

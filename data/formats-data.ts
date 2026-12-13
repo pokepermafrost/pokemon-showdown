@@ -224,8 +224,8 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "doublesTier": "DOU"
   },
   "clam1": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+    "tier": "NFE",
+    "doublesTier": "NFE"
   },
   "clam2": {
     "tier": "UU",
@@ -235,13 +235,29 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "OU",
     "doublesTier": "DOU"
   },
-  "muskox": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+  "muskoat": {
+    "tier": "OU",
+    "doublesTier": "DOU"
   },
-  "muskoxmega": {
-    "tier": "UU",
-    "doublesTier": "DUU"
+  "muskoatmega": {
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  "drakkar1": {
+    "tier": "NFE",
+    "doublesTier": "NFE"
+  },
+  "drakkar2": {
+    "tier": "NFE",
+    "doublesTier": "NFE"
+  },
+  "drakkar3": {
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  "drakkar3mega": {
+    "tier": "Uber",
+    "doublesTier": "DUber"
   },
   "virusbaby": {
     "tier": "UU",

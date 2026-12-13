@@ -818,7 +818,6 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 					];
 				}
 				itemTable.add(item.id);
-				*/
 			}
 		},
 		onBegin() {
