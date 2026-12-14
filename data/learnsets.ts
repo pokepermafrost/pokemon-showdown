@@ -4834,7 +4834,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "tamuffin": {
+  "tamiffin": {
     "learnset": {
       "watergun": [
         "9L1"
@@ -5967,7 +5967,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "drakkar1": {
+  "drakkoast": {
     "learnset": {
       "tackle": [
         "9L1"
@@ -5975,6 +5975,112 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "withdraw": [
         "9L1"
       ],
+      "agility": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "waterpulse": [
+        "9M"
+      ],
+      "chillingwater": [
+        "9M"
+      ],
+      "dragontail": [
+        "9M"
+      ],
+      "raindance": [
+        "9M"
+      ],
+      "bodyslam": [
+        "9M"
+      ],
+      "dragonclaw": [
+        "9M"
+      ],
+      "stompingtantrum": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "swordsdance": [
+        "9M"
+      ],
+      "bodypress": [
+        "9M"
+      ],
+      "flashcannon": [
+        "9M"
+      ],
+      "ironhead": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "liquidation": [
+        "9M"
+      ],
+      "tailwind": [
+        "9M"
+      ],
+      "dragonpulse": [
+        "9M"
+      ],
+      "heavyslam": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "hydropump": [
+        "9M"
+      ],
+      "hurricane": [
+        "9M"
+      ],
+      "thunderbolt": [
+        "9M"
+      ],
+      "thunder": [
+        "9M"
+      ],
+      "weatherball": [
+        "9M"
+      ],
+      "muddywater": [
+        "9M"
+      ],
+      "irondefense": [
+        "9M"
+      ],
+      "dragoncheer": [
+        "9M"
+      ],
+      "dracometeor": [
+        "9T"
+      ],
+      "steelbeam": [
+        "9T"
+      ],
+      "doubleedge": [
+        "9T"
+      ],
+      "wavecrash": [
+        "9T"
+      ],
+      "wideguard": [
+        "9E"
+      ]
+    }
+  },
+  "drakkar1": {
+    "learnset": {
       "whirlpool": [
         "9L1"
       ],
@@ -6122,7 +6228,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "drakkar2": {
+  "drakkoskip": {
     "learnset": {
       "tackle": [
         "9L1"
@@ -6277,7 +6383,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "drakkar3": {
+  "berserkkar": {
     "learnset": {
       "tackle": [
         "9L1"

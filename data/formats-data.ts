@@ -183,7 +183,7 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "OU",
     "doublesTier": "DOU"
   },
-  "tamuffin": {
+  "tamiffin": {
     "tier": "NFE",
     "doublesTier": "NFE"
   },
@@ -243,19 +243,19 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "OU",
     "doublesTier": "DOU"
   },
-  "drakkar1": {
+  "drakkoast": {
     "tier": "NFE",
     "doublesTier": "NFE"
   },
-  "drakkar2": {
+  "drakkoskip": {
     "tier": "NFE",
     "doublesTier": "NFE"
   },
-  "drakkar3": {
+  "berserkkar": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
-  "drakkar3mega": {
+  "berserkkarmega": {
     "tier": "Uber",
     "doublesTier": "DUber"
   },

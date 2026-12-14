@@ -2669,9 +2669,9 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		shortDesc:
 			"If held by a Muskoat, this item allows it to Mega Evolve in battle.",
 	},
-	drakkar3ite: {
-		name: "Drakkar 3ite",
+	berserkkite: {
+		name: "Berserkkite",
 		shortDesc:
-			"If held by a Drakkar 3, this item allows it to Mega Evolve in battle.",
+			"If held by a Berserkkar, this item allows it to Mega Evolve in battle.",
 	},
 };

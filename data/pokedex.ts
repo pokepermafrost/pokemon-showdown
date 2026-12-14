@@ -1328,10 +1328,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     ],
     "prevo": "Silipup"
   },
-  "tamuffin": {
+  "tamiffin": {
     "num": 2038,
     "gen": 9,
-    "name": "Tamuffin",
+    "name": "Tamiffin",
     "types": [
       "Water",
       "Flying"
@@ -1384,7 +1384,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Water 1",
       "Flying"
     ],
-    "prevo": "Tamuffin"
+    "prevo": "Tamiffin"
   },
   "alegury": {
     "num": 2040,
@@ -1741,16 +1741,17 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "forme": "Mega",
     "requiredItem": "Muskoatite"
   },
-  "drakkar1": {
+  "drakkoast": {
     "num": 2050,
     "gen": 9,
-    "name": "Drakkar 1",
+    "name": "Drakkoast",
     "types": [
       "Water",
       "Dragon"
     ],
     "abilities": {
       "0": "Wind Rider",
+      "1": "Berserk",
       "H": "Steely Spirit"
     },
     "baseStats": {
@@ -1768,19 +1769,20 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Mineral"
     ],
     "evos": [
-      "Drakkar 2"
+      "Drakkoskip"
     ]
   },
-  "drakkar2": {
+  "drakkoskip": {
     "num": 2051,
     "gen": 9,
-    "name": "Drakkar 2",
+    "name": "Drakkoskip",
     "types": [
       "Water",
       "Dragon"
     ],
     "abilities": {
       "0": "Wind Rider",
+      "1": "Berserk",
       "H": "Steely Spirit"
     },
     "baseStats": {
@@ -1797,21 +1799,22 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Water 1",
       "Mineral"
     ],
-    "prevo": "Drakkar 1",
+    "prevo": "Drakkoast",
     "evos": [
-      "Drakkar 3"
+      "Berserkkar"
     ]
   },
-  "drakkar3": {
+  "berserkkar": {
     "num": 2052,
     "gen": 9,
-    "name": "Drakkar 3",
+    "name": "Berserkkar",
     "types": [
       "Water",
       "Dragon"
     ],
     "abilities": {
       "0": "Wind Rider",
+      "1": "Berserk",
       "H": "Steely Spirit"
     },
     "baseStats": {
@@ -1828,12 +1831,12 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Water 1",
       "Mineral"
     ],
-    "prevo": "Drakkar 2"
+    "prevo": "Drakkoskip"
   },
-  "drakkar3mega": {
+  "berserkkarmega": {
     "num": 2052,
     "gen": 9,
-    "name": "Drakkar 3-Mega",
+    "name": "Berserkkar-Mega",
     "types": [
       "Water",
       "Dragon"
@@ -1855,9 +1858,9 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Water 1",
       "Mineral"
     ],
-    "baseSpecies": "Drakkar 3",
+    "baseSpecies": "Berserkkar",
     "forme": "Mega",
-    "requiredItem": "Drakkar 3ite"
+    "requiredItem": "Berserkkite"
   },
   "ebeoverlord": {
     "num": 2054,

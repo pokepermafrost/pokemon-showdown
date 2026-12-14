@@ -8268,10 +8268,10 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: 2006,
 	},
-	drakkar3ite: {
-		name: "Drakkar 3ite",
-		megaStone: { "Drakkar 3": "Drakkar 3-Mega" },
-		itemUser: ["Drakkar 3"],
+	berserkkite: {
+		name: "Berserkkite",
+		megaStone: { "Berserkkar": "Berserkkar-Mega" },
+		itemUser: ["Berserkkar"],
 		onTakeItem(item, source) {
 			return !item.megaStone?.[source.baseSpecies.baseSpecies];
 		},
