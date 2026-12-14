@@ -223,11 +223,11 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "OU",
     "doublesTier": "DOU"
   },
-  "clam1": {
+  "claming": {
     "tier": "NFE",
     "doublesTier": "NFE"
   },
-  "clam2": {
+  "splatongue": {
     "tier": "UU",
     "doublesTier": "DUU"
   },

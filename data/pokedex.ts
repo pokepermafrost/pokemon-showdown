@@ -1607,10 +1607,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     ],
     "maxHP": 1
   },
-  "clam1": {
+  "claming": {
     "num": 2046,
     "gen": 9,
-    "name": "Clam 1",
+    "name": "Claming",
     "types": [
       "Rock",
       "Water"
@@ -1631,12 +1631,15 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 1,
     "eggGroups": [
       "Mineral"
+    ],
+    "evos": [
+      "Splatongue"
     ]
   },
-  "clam2": {
+  "splatongue": {
     "num": 2047,
     "gen": 9,
-    "name": "Clam 2",
+    "name": "Splatongue",
     "types": [
       "Rock",
       "Water"
@@ -1657,6 +1660,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "weightkg": 1,
     "eggGroups": [
       "Mineral"
+    ],
+    "prevo": "Claming",
+    "evos": [
+      "EBE-Sentinel"
     ]
   },
   "ebesentinel": {
@@ -1684,7 +1691,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "eggGroups": [
       "Mineral",
       "Amorphous"
-    ]
+    ],
+    "prevo": "Splatongue"
   },
   "muskoat": {
     "num": 2049,

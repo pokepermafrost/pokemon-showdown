@@ -5646,7 +5646,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "clam1": {
+  "claming": {
     "learnset": {
       "clamp": [
         "9L1"
@@ -5692,7 +5692,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "clam2": {
+  "splatongue": {
     "learnset": {
       "acidarmor": [
         "9L1"
@@ -5734,16 +5734,16 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L21"
       ],
       "razorshell": [
-        "9L25"
+        "9L27"
       ],
       "shoreup": [
-        "9L30"
+        "9L31"
       ],
       "painsplit": [
-        "9L35"
+        "9L37"
       ],
       "gunkshot": [
-        "9L38"
+        "9L40"
       ]
     }
   },
@@ -5795,28 +5795,28 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L21"
       ],
       "razorshell": [
-        "9L25"
+        "9L27"
       ],
       "shoreup": [
-        "9L30"
+        "9L31"
       ],
       "painsplit": [
-        "9L35"
+        "9L37"
       ],
       "gunkshot": [
-        "9L38"
-      ],
-      "bodyslam": [
         "9L40"
       ],
-      "earthpower": [
+      "bodyslam": [
         "9L42"
       ],
+      "earthpower": [
+        "9L45"
+      ],
       "curse": [
-        "9L47"
+        "9L49"
       ],
       "sludgewave": [
-        "9L50"
+        "9L51"
       ],
       "landswrath": [
         "9L55"
