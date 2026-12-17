@@ -453,7 +453,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "abilities": {
       "0": "Castling",
       "1": "Swift Swim",
-      "H": "Truant"
+      "H": "Rain Dish"
     },
     "baseStats": {
       "hp": 106,

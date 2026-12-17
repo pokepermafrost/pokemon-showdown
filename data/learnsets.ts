@@ -124,6 +124,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "alluringvoice": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
       "cut": [
         "9M"
       ],
@@ -265,6 +268,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "alluringvoice": [
+        "9M"
+      ],
+      "rest": [
         "9M"
       ],
       "cut": [
@@ -415,6 +421,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "alluringvoice": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
       "cut": [
         "9M"
       ],
@@ -515,6 +524,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "endeavor": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "cut": [
@@ -627,6 +639,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "endeavor": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "cut": [
@@ -746,6 +761,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "endeavor": [
         "9M"
       ],
+      "substitute": [
+        "9M"
+      ],
       "cut": [
         "9M"
       ],
@@ -815,7 +833,8 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "wavecrash": [
-        "9L44"
+        "9L44",
+        "9T"
       ],
       "protect": [
         "9M"
@@ -875,6 +894,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9T"
       ],
       "muddywater": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "surf": [
@@ -959,7 +981,8 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "wavecrash": [
-        "9L47"
+        "9L47",
+        "9T"
       ],
       "protect": [
         "9M"
@@ -1016,6 +1039,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9T"
       ],
       "muddywater": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "surf": [
@@ -1099,7 +1125,8 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "wavecrash": [
-        "9L51"
+        "9L51",
+        "9T"
       ],
       "hydrocannon": [
         "9T"
@@ -1162,6 +1189,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9T"
       ],
       "muddywater": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "surf": [
@@ -1301,6 +1331,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "sludgewave": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
       "tripleaxel": [
         "9T"
       ],
@@ -1422,6 +1458,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "sludgewave": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
       "tripleaxel": [
         "9T"
       ],
@@ -1452,6 +1494,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "darkterrain": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "curse": [
@@ -1569,6 +1617,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "darkterrain": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
       "knockoff": [
         "9E"
       ]
@@ -1665,6 +1719,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "ironhead": [
         "9M"
       ],
+      "substitute": [
+        "9M"
+      ],
       "liquidation": [
         "9M"
       ],
@@ -1724,13 +1781,17 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ],
       "coaching": [
         "9T"
+      ],
+      "highjumpkick": [
+        "9T"
       ]
     }
   },
   "quaxelot": {
     "learnset": {
       "highjumpkick": [
-        "9L1"
+        "9L1",
+        "9T"
       ],
       "peck": [
         "9L1"
@@ -1819,6 +1880,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "ironhead": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "liquidation": [
@@ -1931,7 +1995,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L42",
         "9M"
       ],
-      "glare": [
+      "kingsshield": [
         "9L45"
       ],
       "bounce": [
@@ -1997,6 +2061,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "ironhead": [
         "9M"
       ],
+      "substitute": [
+        "9M"
+      ],
       "liquidation": [
         "9M"
       ],
@@ -2052,6 +2119,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9T"
       ],
       "coaching": [
+        "9T"
+      ],
+      "highjumpkick": [
         "9T"
       ]
     }
@@ -2174,6 +2244,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "ironhead": [
         "9M"
       ],
+      "substitute": [
+        "9M"
+      ],
       "liquidation": [
         "9M"
       ],
@@ -2229,6 +2302,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9T"
       ],
       "coaching": [
+        "9T"
+      ],
+      "highjumpkick": [
         "9T"
       ]
     }
@@ -2350,6 +2426,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "blackice": [
+        "9M"
+      ],
+      "rest": [
         "9M"
       ],
       "rockclimb": [
@@ -2488,6 +2567,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "blackice": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
       "rockclimb": [
         "9M"
       ],
@@ -2606,6 +2688,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "thunder": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
       "strength": [
         "9M"
       ],
@@ -2713,6 +2801,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "thunder": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "strength": [
@@ -2828,6 +2922,15 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "gigaimpact": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "helpinghand": [
         "9M"
       ],
       "cut": [
@@ -2960,6 +3063,15 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "gigaimpact": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
       "cut": [
         "9M"
       ],
@@ -3088,6 +3200,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "encore": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "cut": [
@@ -3245,6 +3363,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "endeavor": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
       "cut": [
         "9M"
       ],
@@ -3397,6 +3521,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "endeavor": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
       "cut": [
         "9M"
       ],
@@ -3516,9 +3646,6 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "rest": [
         "9M"
       ],
-      "rockslide": [
-        "9M"
-      ],
       "swordsdance": [
         "9M"
       ],
@@ -3537,13 +3664,13 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "icespinner": [
         "9M"
       ],
-      "earthquake": [
-        "9M"
-      ],
       "gigaimpact": [
         "9M"
       ],
       "smackdown": [
+        "9M"
+      ],
+      "helpinghand": [
         "9M"
       ],
       "surf": [
@@ -3680,9 +3807,6 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "rest": [
         "9M"
       ],
-      "rockslide": [
-        "9M"
-      ],
       "swordsdance": [
         "9M"
       ],
@@ -3701,13 +3825,13 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "icespinner": [
         "9M"
       ],
-      "earthquake": [
-        "9M"
-      ],
       "gigaimpact": [
         "9M"
       ],
       "smackdown": [
+        "9M"
+      ],
+      "helpinghand": [
         "9M"
       ],
       "surf": [
@@ -3850,6 +3974,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "painsplit": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
       "strength": [
         "9M"
       ],
@@ -3979,6 +4109,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "painsplit": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "strength": [
@@ -4118,6 +4254,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "painsplit": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
       "strength": [
         "9M"
       ],
@@ -4185,6 +4327,15 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "fly": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "helpinghand": [
         "9M"
       ]
     }
@@ -4260,9 +4411,6 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "snowscape": [
         "9M"
       ],
-      "dazzlinggleam": [
-        "9M"
-      ],
       "grassknot": [
         "9M"
       ],
@@ -4270,9 +4418,6 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "gigadrain": [
-        "9M"
-      ],
-      "heatwave": [
         "9M"
       ],
       "energyball": [
@@ -4284,16 +4429,10 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "calmmind": [
         "9M"
       ],
-      "helpinghand": [
-        "9M"
-      ],
       "icebeam": [
         "9M"
       ],
       "fireblast": [
-        "9M"
-      ],
-      "blizzard": [
         "9M"
       ],
       "charm": [
@@ -4309,6 +4448,15 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "fly": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "helpinghand": [
         "9M"
       ]
     }
@@ -4367,9 +4515,6 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "lightscreen": [
         "9M"
       ],
-      "substitute": [
-        "9M"
-      ],
       "endeavor": [
         "9M"
       ],
@@ -4398,6 +4543,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "playrough": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ]
     }
@@ -4501,6 +4652,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ],
       "playrough": [
         "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
       ]
     }
   },
@@ -4603,6 +4760,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "playrough": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ]
     }
@@ -4714,6 +4874,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "playrough": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ]
     }
@@ -4831,6 +4997,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ],
       "playrough": [
         "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
       ]
     }
   },
@@ -4904,6 +5076,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "psychup": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "fly": [
@@ -5031,6 +5209,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "psychup": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
       "fly": [
         "9M"
       ],
@@ -5127,6 +5311,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "darkpulse": [
@@ -5228,6 +5415,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "darkpulse": [
@@ -5335,6 +5525,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "darkpulse": [
@@ -5534,7 +5727,10 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "icebeam": [
         "9M"
       ],
-      "blizzard": [
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "cut": [
@@ -5667,7 +5863,8 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L12"
       ],
       "protect": [
-        "9L15"
+        "9L15",
+        "9M"
       ],
       "stockpile": [
         "9L18"
@@ -5688,7 +5885,71 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L30"
       ],
       "painsplit": [
-        "9L35"
+        "9L35",
+        "9M"
+      ],
+      "waterpulse": [
+        "9M"
+      ],
+      "chillingwater": [
+        "9M"
+      ],
+      "raindance": [
+        "9M"
+      ],
+      "sandstorm": [
+        "9M"
+      ],
+      "dig": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "eerieimpulse": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "stealthrock": [
+        "9M"
+      ],
+      "amnesia": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "hydropump": [
+        "9M"
+      ],
+      "toxic": [
+        "9M"
+      ],
+      "gunkshot": [
+        "9M"
+      ],
+      "psychup": [
+        "9M"
+      ],
+      "muddywater": [
+        "9M"
+      ],
+      "dive": [
+        "9M"
+      ],
+      "surf": [
+        "9M"
+      ],
+      "toxicspikes": [
+        "9E"
+      ],
+      "lifedew": [
+        "9E"
+      ],
+      "detect": [
+        "9E"
       ]
     }
   },
@@ -5719,7 +5980,8 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L12"
       ],
       "protect": [
-        "9L15"
+        "9L15",
+        "9M"
       ],
       "stockpile": [
         "9L18"
@@ -5740,10 +6002,72 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L31"
       ],
       "painsplit": [
-        "9L37"
+        "9L37",
+        "9M"
       ],
       "gunkshot": [
-        "9L40"
+        "9L40",
+        "9M"
+      ],
+      "waterpulse": [
+        "9M"
+      ],
+      "chillingwater": [
+        "9M"
+      ],
+      "raindance": [
+        "9M"
+      ],
+      "sandstorm": [
+        "9M"
+      ],
+      "dig": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "eerieimpulse": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "stealthrock": [
+        "9M"
+      ],
+      "amnesia": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "hydropump": [
+        "9M"
+      ],
+      "toxic": [
+        "9M"
+      ],
+      "psychup": [
+        "9M"
+      ],
+      "muddywater": [
+        "9M"
+      ],
+      "dive": [
+        "9M"
+      ],
+      "surf": [
+        "9M"
+      ],
+      "toxicspikes": [
+        "9E"
+      ],
+      "lifedew": [
+        "9E"
+      ],
+      "detect": [
+        "9E"
       ]
     }
   },
@@ -5780,7 +6104,8 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L12"
       ],
       "protect": [
-        "9L15"
+        "9L15",
+        "9M"
       ],
       "stockpile": [
         "9L18"
@@ -5801,22 +6126,28 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L31"
       ],
       "painsplit": [
-        "9L37"
+        "9L37",
+        "9M"
       ],
       "gunkshot": [
-        "9L40"
+        "9L40",
+        "9M"
       ],
       "bodyslam": [
-        "9L42"
+        "9L42",
+        "9M"
       ],
       "earthpower": [
-        "9L45"
+        "9L45",
+        "9M"
       ],
       "curse": [
-        "9L49"
+        "9L49",
+        "9T"
       ],
       "sludgewave": [
-        "9L51"
+        "9L51",
+        "9M"
       ],
       "landswrath": [
         "9L55"
@@ -5828,10 +6159,128 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L62"
       ],
       "meteorbeam": [
-        "9L65"
+        "9L65",
+        "9T"
       ],
       "fissure": [
         "9L70"
+      ],
+      "bulldoze": [
+        "9M"
+      ],
+      "rocktomb": [
+        "9M"
+      ],
+      "venoshock": [
+        "9M"
+      ],
+      "poisonjab": [
+        "9M"
+      ],
+      "stompingtantrum": [
+        "9M"
+      ],
+      "rockslide": [
+        "9M"
+      ],
+      "bodypress": [
+        "9M"
+      ],
+      "powergem": [
+        "9M"
+      ],
+      "liquidation": [
+        "9M"
+      ],
+      "heavyslam": [
+        "9M"
+      ],
+      "sludgebomb": [
+        "9M"
+      ],
+      "earthquake": [
+        "9M"
+      ],
+      "stoneedge": [
+        "9M"
+      ],
+      "gigaimpact": [
+        "9M"
+      ],
+      "smackdown": [
+        "9M"
+      ],
+      "strength": [
+        "9M"
+      ],
+      "rocksmash": [
+        "9M"
+      ],
+      "terrainpulse": [
+        "9T"
+      ],
+      "scorchingsands": [
+        "9T"
+      ],
+      "waterpulse": [
+        "9M"
+      ],
+      "chillingwater": [
+        "9M"
+      ],
+      "raindance": [
+        "9M"
+      ],
+      "sandstorm": [
+        "9M"
+      ],
+      "dig": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "eerieimpulse": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "stealthrock": [
+        "9M"
+      ],
+      "amnesia": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "hydropump": [
+        "9M"
+      ],
+      "toxic": [
+        "9M"
+      ],
+      "psychup": [
+        "9M"
+      ],
+      "muddywater": [
+        "9M"
+      ],
+      "dive": [
+        "9M"
+      ],
+      "surf": [
+        "9M"
+      ],
+      "toxicspikes": [
+        "9E"
+      ],
+      "lifedew": [
+        "9E"
+      ],
+      "detect": [
+        "9E"
       ]
     }
   },
@@ -5929,9 +6378,6 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "earthpower": [
         "9M"
       ],
-      "muddywater": [
-        "9M"
-      ],
       "sludgebomb": [
         "9M"
       ],
@@ -5945,6 +6391,9 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "psychicnoise": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "strength": [
@@ -6142,9 +6591,6 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L70",
         "9T"
       ],
-      "waterspout": [
-        "9L75"
-      ],
       "agility": [
         "9M"
       ],
@@ -6297,9 +6743,6 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9L74",
         "9T"
       ],
-      "waterspout": [
-        "9L79"
-      ],
       "agility": [
         "9M"
       ],
@@ -6451,9 +6894,6 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "wavecrash": [
         "9L78",
         "9T"
-      ],
-      "waterspout": [
-        "9L82"
       ],
       "agility": [
         "9M"
@@ -6666,6 +7106,15 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       "focuspunch": [
         "9M"
       ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
       "cut": [
         "9M"
       ],
@@ -6819,6 +7268,12 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "psychicnoise": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
         "9M"
       ],
       "cut": [
