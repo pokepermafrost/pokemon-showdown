@@ -1,7 +1,9 @@
 export const Moves: import('../../../sim/dex-moves').ModdedMoveDataTable = {
 	// Add back moves that aren't in Gen 9 (only those needed)
 	anchorshot: { inherit: true, isNonstandard: null },
+	mindblown: { inherit: true, isNonstandard: null },
 	oblivionwing: { inherit: true, isNonstandard: null },
+	searingshot: { inherit: true, isNonstandard: null },
 
   // Add back moves that aren't in Champions (TODO: filter these at some point)
   absorb: { inherit: true, isNonstandard: null },

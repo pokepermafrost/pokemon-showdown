@@ -5640,19 +5640,22 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9M"
       ],
       "aircutter": [
-        "9L24"
+        "9L23"
       ],
       "reflect": [
-        "9L27",
+        "9L26",
         "9M"
       ],
       "tailwind": [
-        "9L31",
+        "9L30",
         "9M"
       ],
       "airslash": [
-        "9L34",
+        "9L32",
         "9M"
+      ],
+      "eeriespell": [
+        "9L34"
       ],
       "darkpulse": [
         "9L37",
@@ -5747,7 +5750,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "ebeguardian": {
+  "quarklet": {
     "learnset": {
       "bubble": [
         "9L1"
@@ -6071,7 +6074,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "ebesentinel": {
+  "surveivalve": {
     "learnset": {
       "shellsmash": [
         "9L1"
@@ -6413,6 +6416,1059 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ],
       "moonblast": [
         "9E"
+      ]
+    }
+  },
+  "wickid": {
+    "learnset": {
+      "astonish": [
+        "9L1"
+      ],
+      "grudge": [
+        "9L1"
+      ],
+      "absorb": [
+        "9L4"
+      ],
+      "shadowsneak": [
+        "9L9"
+      ],
+      "growth": [
+        "9L12"
+      ],
+      "leechseed": [
+        "9L14"
+      ],
+      "razorleaf": [
+        "9L18"
+      ],
+      "facade": [
+        "9L22",
+        "9M"
+      ],
+      "megadrain": [
+        "9L25"
+      ],
+      "spikyshield": [
+        "9L30"
+      ],
+      "suckerpunch": [
+        "9L35"
+      ],
+      "sunnyday": [
+        "9L38",
+        "9M"
+      ],
+      "gigadrain": [
+        "9L40",
+        "9M"
+      ],
+      "willowisp": [
+        "9L42",
+        "9M"
+      ],
+      "fierydance": [
+        "9L45"
+      ],
+      "solarblade": [
+        "9L48",
+        "9M"
+      ],
+      "shadowball": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "hex": [
+        "9M"
+      ],
+      "flamecharge": [
+        "9M"
+      ],
+      "bulletseed": [
+        "9M"
+      ],
+      "falseswipe": [
+        "9M"
+      ],
+      "brickbreak": [
+        "9M"
+      ],
+      "firepunch": [
+        "9M"
+      ],
+      "seedbomb": [
+        "9M"
+      ],
+      "grassknot": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "taunt": [
+        "9M"
+      ],
+      "swordsdance": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "energyball": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "grassyterrain": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "solarbeam": [
+        "9M"
+      ],
+      "painsplit": [
+        "9M"
+      ],
+      "psychup": [
+        "9M"
+      ],
+      "overheat": [
+        "9M"
+      ],
+      "cut": [
+        "9M"
+      ],
+      "strength": [
+        "9M"
+      ],
+      "curse": [
+        "9T"
+      ],
+      "grassyglide": [
+        "9T"
+      ],
+      "attackorder": [
+        "9L1"
+      ]
+    }
+  },
+  "wicker2": {
+    "learnset": {
+      "astonish": [
+        "9L1"
+      ],
+      "grudge": [
+        "9L1"
+      ],
+      "absorb": [
+        "9L5"
+      ],
+      "shadowsneak": [
+        "9L10"
+      ],
+      "growth": [
+        "9L13"
+      ],
+      "leechseed": [
+        "9L15"
+      ],
+      "razorleaf": [
+        "9L19"
+      ],
+      "shadowpunch": [
+        "9L21"
+      ],
+      "facade": [
+        "9L24",
+        "9M"
+      ],
+      "megadrain": [
+        "9L26"
+      ],
+      "curse": [
+        "9L29",
+        "9T"
+      ],
+      "hex": [
+        "9L32",
+        "9M"
+      ],
+      "spikyshield": [
+        "9L34"
+      ],
+      "suckerpunch": [
+        "9L37"
+      ],
+      "sunnyday": [
+        "9L39",
+        "9M"
+      ],
+      "gigadrain": [
+        "9L42",
+        "9M"
+      ],
+      "willowisp": [
+        "9L44",
+        "9M"
+      ],
+      "fierydance": [
+        "9L47"
+      ],
+      "solarblade": [
+        "9L49",
+        "9M"
+      ],
+      "psychoshift": [
+        "9L52"
+      ],
+      "finalgambit": [
+        "9L56"
+      ],
+      "shadowclaw": [
+        "9M"
+      ],
+      "poltergeist": [
+        "9T"
+      ],
+      "darkpulse": [
+        "9M"
+      ],
+      "shadowball": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "flamecharge": [
+        "9M"
+      ],
+      "bulletseed": [
+        "9M"
+      ],
+      "falseswipe": [
+        "9M"
+      ],
+      "brickbreak": [
+        "9M"
+      ],
+      "firepunch": [
+        "9M"
+      ],
+      "seedbomb": [
+        "9M"
+      ],
+      "grassknot": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "taunt": [
+        "9M"
+      ],
+      "swordsdance": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "energyball": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "grassyterrain": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "solarbeam": [
+        "9M"
+      ],
+      "painsplit": [
+        "9M"
+      ],
+      "psychup": [
+        "9M"
+      ],
+      "overheat": [
+        "9M"
+      ],
+      "cut": [
+        "9M"
+      ],
+      "strength": [
+        "9M"
+      ],
+      "grassyglide": [
+        "9T"
+      ],
+      "attackorder": [
+        "9L1"
+      ]
+    }
+  },
+  "merlin1": {
+    "learnset": {
+      "gust": [
+        "9L1"
+      ],
+      "quickattack": [
+        "9L4"
+      ],
+      "confusion": [
+        "9L8"
+      ],
+      "confuseray": [
+        "9L12"
+      ],
+      "psybeam": [
+        "9L16"
+      ],
+      "airslash": [
+        "9L20",
+        "9M"
+      ],
+      "miracleeye": [
+        "9L23"
+      ],
+      "featherdance": [
+        "9L25"
+      ],
+      "hypnosis": [
+        "9L28"
+      ],
+      "ominouswind": [
+        "9L32"
+      ],
+      "psyshock": [
+        "9L36",
+        "9M"
+      ],
+      "tailwind": [
+        "9L40",
+        "9M"
+      ],
+      "skillswap": [
+        "9L44",
+        "9M"
+      ],
+      "hurricane": [
+        "9L47",
+        "9M"
+      ],
+      "esperwing": [
+        "9L51"
+      ],
+      "roost": [
+        "9L55"
+      ],
+      "aeroblast": [
+        "9L60"
+      ],
+      "charm": [
+        "9M"
+      ],
+      "agility": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "hex": [
+        "9M"
+      ],
+      "uturn": [
+        "9M"
+      ],
+      "reflect": [
+        "9M"
+      ],
+      "lightscreen": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "psychic": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "cut": [
+        "9M"
+      ],
+      "fly": [
+        "9M"
+      ],
+      "eeriespell": [
+        "9E"
+      ],
+      "triattack": [
+        "9E"
+      ],
+      "trick": [
+        "9E"
+      ]
+    }
+  },
+  "merlin2": {
+    "learnset": {
+      "gust": [
+        "9L1"
+      ],
+      "quickattack": [
+        "9L4"
+      ],
+      "confusion": [
+        "9L8"
+      ],
+      "confuseray": [
+        "9L12"
+      ],
+      "psybeam": [
+        "9L16"
+      ],
+      "airslash": [
+        "9L20",
+        "9M"
+      ],
+      "miracleeye": [
+        "9L23"
+      ],
+      "featherdance": [
+        "9L25"
+      ],
+      "hypnosis": [
+        "9L30"
+      ],
+      "ominouswind": [
+        "9L34"
+      ],
+      "psyshock": [
+        "9L38",
+        "9M"
+      ],
+      "tailwind": [
+        "9L41",
+        "9M"
+      ],
+      "skillswap": [
+        "9L46",
+        "9M"
+      ],
+      "hurricane": [
+        "9L50",
+        "9M"
+      ],
+      "esperwing": [
+        "9L53"
+      ],
+      "roost": [
+        "9L58"
+      ],
+      "aeroblast": [
+        "9L62"
+      ],
+      "charm": [
+        "9M"
+      ],
+      "agility": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "hex": [
+        "9M"
+      ],
+      "uturn": [
+        "9M"
+      ],
+      "reflect": [
+        "9M"
+      ],
+      "lightscreen": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "psychic": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "cut": [
+        "9M"
+      ],
+      "fly": [
+        "9M"
+      ],
+      "eeriespell": [
+        "9E"
+      ],
+      "triattack": [
+        "9E"
+      ],
+      "trick": [
+        "9E"
+      ]
+    }
+  },
+  "skua1": {
+    "learnset": {
+      "peck": [
+        "9L1"
+      ],
+      "leer": [
+        "9L4"
+      ],
+      "pluck": [
+        "9L8"
+      ],
+      "thief": [
+        "9L11",
+        "9T"
+      ],
+      "steelwing": [
+        "9L14"
+      ],
+      "aerialace": [
+        "9L18",
+        "9M"
+      ],
+      "agility": [
+        "9L21",
+        "9M"
+      ],
+      "knockoff": [
+        "9L25"
+      ],
+      "swagger": [
+        "9L28"
+      ],
+      "honeclaws": [
+        "9L32"
+      ],
+      "beatup": [
+        "9L36"
+      ],
+      "snatch": [
+        "9L39"
+      ],
+      "slash": [
+        "9L42"
+      ],
+      "trick": [
+        "9L44"
+      ],
+      "foulplay": [
+        "9L47",
+        "9M"
+      ],
+      "bravebird": [
+        "9L51",
+        "9T"
+      ],
+      "screech": [
+        "9L55"
+      ],
+      "skyattack": [
+        "9L60"
+      ],
+      "faketears": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "facade": [
+        "9M"
+      ],
+      "falseswipe": [
+        "9M"
+      ],
+      "airslash": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "taunt": [
+        "9M"
+      ],
+      "darkpulse": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "tailwind": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "hurricane": [
+        "9M"
+      ],
+      "cut": [
+        "9M"
+      ],
+      "fly": [
+        "9M"
+      ],
+      "dualwingbeat": [
+        "9T"
+      ],
+      "lashout": [
+        "9T"
+      ],
+      "leechlife": [
+        "9E"
+      ]
+    }
+  },
+  "skua2": {
+    "learnset": {
+      "peck": [
+        "9L1"
+      ],
+      "leer": [
+        "9L4"
+      ],
+      "pluck": [
+        "9L8"
+      ],
+      "thief": [
+        "9L11",
+        "9T"
+      ],
+      "steelwing": [
+        "9L14"
+      ],
+      "aerialace": [
+        "9L18",
+        "9M"
+      ],
+      "agility": [
+        "9L21",
+        "9M"
+      ],
+      "knockoff": [
+        "9L25"
+      ],
+      "swagger": [
+        "9L30"
+      ],
+      "honeclaws": [
+        "9L33"
+      ],
+      "beatup": [
+        "9L37"
+      ],
+      "snatch": [
+        "9L41"
+      ],
+      "slash": [
+        "9L44"
+      ],
+      "trick": [
+        "9L47"
+      ],
+      "foulplay": [
+        "9L50",
+        "9M"
+      ],
+      "bravebird": [
+        "9L53",
+        "9T"
+      ],
+      "screech": [
+        "9L56"
+      ],
+      "skyattack": [
+        "9L62"
+      ],
+      "faketears": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "facade": [
+        "9M"
+      ],
+      "falseswipe": [
+        "9M"
+      ],
+      "airslash": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "taunt": [
+        "9M"
+      ],
+      "darkpulse": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "tailwind": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "hurricane": [
+        "9M"
+      ],
+      "cut": [
+        "9M"
+      ],
+      "fly": [
+        "9M"
+      ],
+      "dualwingbeat": [
+        "9T"
+      ],
+      "lashout": [
+        "9T"
+      ],
+      "leechlife": [
+        "9E"
+      ]
+    }
+  },
+  "sunarthorse": {
+    "learnset": {
+      "tackle": [
+        "9L1"
+      ],
+      "tailwhip": [
+        "9L1"
+      ],
+      "ember": [
+        "9L4"
+      ],
+      "doublekick": [
+        "9L7"
+      ],
+      "quickattack": [
+        "9L12"
+      ],
+      "flamecharge": [
+        "9L15",
+        "9M"
+      ],
+      "stomp": [
+        "9L19"
+      ],
+      "flamewheel": [
+        "9L23"
+      ],
+      "swift": [
+        "9L27"
+      ],
+      "highhorsepower": [
+        "9L31"
+      ],
+      "bodyslam": [
+        "9L34",
+        "9M"
+      ],
+      "blazekick": [
+        "9L36"
+      ],
+      "closecombat": [
+        "9L40"
+      ],
+      "willowisp": [
+        "9L43",
+        "9M"
+      ],
+      "heatwave": [
+        "9L47",
+        "9M"
+      ],
+      "takedown": [
+        "9L50"
+      ],
+      "flareblitz": [
+        "9L55",
+        "9T"
+      ],
+      "overheat": [
+        "9L60",
+        "9M"
+      ],
+      "vcreate": [
+        "9L99"
+      ],
+      "agility": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "firefang": [
+        "9M"
+      ],
+      "lowkick": [
+        "9M"
+      ],
+      "bulldoze": [
+        "9M"
+      ],
+      "sunnyday": [
+        "9M"
+      ],
+      "brickbreak": [
+        "9M"
+      ],
+      "zenheadbutt": [
+        "9M"
+      ],
+      "bulkup": [
+        "9M"
+      ],
+      "stompingtantrum": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "taunt": [
+        "9M"
+      ],
+      "bodypress": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "heavyslam": [
+        "9M"
+      ],
+      "flamethrower": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "fireblast": [
+        "9M"
+      ],
+      "weatherball": [
+        "9M"
+      ],
+      "strength": [
+        "9M"
+      ],
+      "rockclimb": [
+        "9M"
+      ],
+      "rocksmash": [
+        "9M"
+      ],
+      "burningjealousy": [
+        "9T"
+      ],
+      "doubleedge": [
+        "9T"
+      ],
+      "highjumpkick": [
+        "9T"
+      ],
+      "wildcharge": [
+        "9T"
+      ],
+      "solarblade": [
+        "9E"
+      ]
+    }
+  },
+  "firework": {
+    "learnset": {
+      "astonish": [
+        "9L1"
+      ],
+      "ember": [
+        "9L1"
+      ],
+      "rapidspin": [
+        "9L7"
+      ],
+      "quickattack": [
+        "9L10"
+      ],
+      "torment": [
+        "9L14"
+      ],
+      "flamecharge": [
+        "9L17",
+        "9M"
+      ],
+      "nightshade": [
+        "9L20"
+      ],
+      "firespin": [
+        "9L24"
+      ],
+      "flashcannon": [
+        "9L28",
+        "9M"
+      ],
+      "confuseray": [
+        "9L32"
+      ],
+      "infernalparade": [
+        "9L35"
+      ],
+      "encore": [
+        "9L37",
+        "9M"
+      ],
+      "flamethrower": [
+        "9L40",
+        "9M"
+      ],
+      "psychup": [
+        "9L43",
+        "9M"
+      ],
+      "trick": [
+        "9L47"
+      ],
+      "healingwish": [
+        "9L52"
+      ],
+      "searingshot": [
+        "9L55"
+      ],
+      "mindblown": [
+        "9L60"
+      ],
+      "memento": [
+        "9L65"
+      ],
+      "charm": [
+        "9M"
+      ],
+      "agility": [
+        "9M"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "acrobatics": [
+        "9M"
+      ],
+      "aerialace": [
+        "9M"
+      ],
+      "hex": [
+        "9M"
+      ],
+      "storedpower": [
+        "9M"
+      ],
+      "foulplay": [
+        "9M"
+      ],
+      "airslash": [
+        "9M"
+      ],
+      "reflect": [
+        "9M"
+      ],
+      "lightscreen": [
+        "9M"
+      ],
+      "dazzlinggleam": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "taunt": [
+        "9M"
+      ],
+      "darkpulse": [
+        "9M"
+      ],
+      "skillswap": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "willowisp": [
+        "9M"
+      ],
+      "shadowball": [
+        "9M"
+      ],
+      "calmmind": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "batonpass": [
+        "9M"
+      ],
+      "darkterrain": [
+        "9M"
+      ],
+      "nastyplot": [
+        "9M"
+      ],
+      "fireblast": [
+        "9M"
+      ],
+      "endeavor": [
+        "9M"
+      ],
+      "fly": [
+        "9M"
+      ],
+      "burningjealousy": [
+        "9T"
+      ],
+      "mistyexplosion": [
+        "9T"
       ]
     }
   },
@@ -6978,7 +8034,7 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
       ]
     }
   },
-  "ebeoverlord": {
+  "kiankrab": {
     "learnset": {
       "metalclaw": [
         "9L1"
@@ -7298,6 +8354,152 @@ export const Learnsets: import("../sim/dex-species").LearnsetDataTable = {
         "9T"
       ],
       "poltergeist": [
+        "9T"
+      ]
+    }
+  },
+  "sednawhale": {
+    "learnset": {
+      "bodyslam": [
+        "9L1",
+        "9M"
+      ],
+      "whirlpool": [
+        "9L1"
+      ],
+      "supersonic": [
+        "9L5"
+      ],
+      "waterpulse": [
+        "9L10",
+        "9M"
+      ],
+      "aquatail": [
+        "9L15"
+      ],
+      "soak": [
+        "9L19"
+      ],
+      "amnesia": [
+        "9L25",
+        "9M"
+      ],
+      "ancientpower": [
+        "9L27"
+      ],
+      "lifedew": [
+        "9L30"
+      ],
+      "calmmind": [
+        "9L33",
+        "9M"
+      ],
+      "icebeam": [
+        "9L36",
+        "9M"
+      ],
+      "raindance": [
+        "9L40",
+        "9M"
+      ],
+      "hydropump": [
+        "9L44",
+        "9M"
+      ],
+      "moonlight": [
+        "9L48"
+      ],
+      "waterspout": [
+        "9L52"
+      ],
+      "mirrorcoat": [
+        "9L56"
+      ],
+      "hypervoice": [
+        "9L60",
+        "9M"
+      ],
+      "psychup": [
+        "9L65",
+        "9M"
+      ],
+      "heavyslam": [
+        "9L68",
+        "9M"
+      ],
+      "originpulse": [
+        "9L72"
+      ],
+      "sheercold": [
+        "9L76"
+      ],
+      "boomburst": [
+        "9L80"
+      ],
+      "perishsong": [
+        "9L85"
+      ],
+      "protect": [
+        "9M"
+      ],
+      "disarmingvoice": [
+        "9M"
+      ],
+      "chillingwater": [
+        "9M"
+      ],
+      "avalanche": [
+        "9M"
+      ],
+      "lightscreen": [
+        "9M"
+      ],
+      "rest": [
+        "9M"
+      ],
+      "bodypress": [
+        "9M"
+      ],
+      "substitute": [
+        "9M"
+      ],
+      "liquidation": [
+        "9M"
+      ],
+      "helpinghand": [
+        "9M"
+      ],
+      "blizzard": [
+        "9M"
+      ],
+      "psychic": [
+        "9M"
+      ],
+      "muddywater": [
+        "9M"
+      ],
+      "psychicnoise": [
+        "9M"
+      ],
+      "surf": [
+        "9M"
+      ],
+      "strength": [
+        "9M"
+      ],
+      "waterfall": [
+        "9M"
+      ],
+      "dive": [
+        "9M"
+      ],
+      "curse": [
+        "9T"
+      ],
+      "wavecrash": [
+        "9T"
+      ],
+      "doubleedge": [
         "9T"
       ]
     }

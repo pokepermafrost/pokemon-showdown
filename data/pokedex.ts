@@ -1559,7 +1559,6 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Dark",
       "Flying"
     ],
-    "gender": "F",
     "abilities": {
       "0": "Insomnia",
       "1": "Snow Cloak",
@@ -1580,10 +1579,10 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
       "Fairy"
     ]
   },
-  "ebeguardian": {
+  "quarklet": {
     "num": 2045,
     "gen": 9,
-    "name": "EBE-Guardian",
+    "name": "Quarklet",
     "types": [
       "Bug",
       "Water"
@@ -1630,7 +1629,8 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "heightm": 1,
     "weightkg": 1,
     "eggGroups": [
-      "Mineral"
+      "Mineral",
+      "Water 3"
     ],
     "evos": [
       "Splatongue"
@@ -1659,17 +1659,18 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "heightm": 1,
     "weightkg": 1,
     "eggGroups": [
-      "Mineral"
+      "Mineral",
+      "Water 3"
     ],
     "prevo": "Claming",
     "evos": [
-      "EBE-Sentinel"
+      "Surveivalve"
     ]
   },
-  "ebesentinel": {
+  "surveivalve": {
     "num": 2048,
     "gen": 9,
-    "name": "EBE-Sentinel",
+    "name": "Surveivalve",
     "types": [
       "Rock",
       "Poison"
@@ -1705,7 +1706,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "abilities": {
       "0": "Rivalry",
       "1": "Fur Coat",
-      "H": "Friend Guard"
+      "H": "Hustle"
     },
     "baseStats": {
       "hp": 85,
@@ -1749,8 +1750,237 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "forme": "Mega",
     "requiredItem": "Muskoatite"
   },
-  "drakkoast": {
+  "wickid": {
     "num": 2050,
+    "gen": 9,
+    "name": "Wickid",
+    "types": [
+      "Grass"
+    ],
+    "gender": "N",
+    "abilities": {
+      "0": "Quick Feet",
+      "1": "Flare Boost",
+      "H": "Harvest"
+    },
+    "baseStats": {
+      "hp": 80,
+      "atk": 65,
+      "def": 50,
+      "spa": 65,
+      "spd": 50,
+      "spe": 25
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "No Eggs"
+    ],
+    "evos": [
+      "Wicker 2"
+    ]
+  },
+  "wicker2": {
+    "num": 2051,
+    "gen": 9,
+    "name": "Wicker 2",
+    "types": [
+      "Grass",
+      "Ghost"
+    ],
+    "gender": "N",
+    "abilities": {
+      "0": "Guts",
+      "1": "Flare Boost",
+      "H": "Flash Fire"
+    },
+    "baseStats": {
+      "hp": 130,
+      "atk": 90,
+      "def": 70,
+      "spa": 90,
+      "spd": 70,
+      "spe": 40
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "No Eggs"
+    ],
+    "prevo": "Wickid"
+  },
+  "merlin1": {
+    "num": 2052,
+    "gen": 9,
+    "name": "Merlin 1",
+    "types": [
+      "Psychic",
+      "Flying"
+    ],
+    "abilities": {
+      "0": "Trace",
+      "1": "Telepathy",
+      "H": "Gale Wings"
+    },
+    "baseStats": {
+      "hp": 45,
+      "atk": 25,
+      "def": 35,
+      "spa": 65,
+      "spd": 45,
+      "spe": 110
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Flying",
+      "Fairy"
+    ],
+    "evos": [
+      "Merlin 2"
+    ]
+  },
+  "merlin2": {
+    "num": 2053,
+    "gen": 9,
+    "name": "Merlin 2",
+    "types": [
+      "Psychic",
+      "Flying"
+    ],
+    "abilities": {
+      "0": "Trace",
+      "1": "Telepathy",
+      "H": "Gale Wings"
+    },
+    "baseStats": {
+      "hp": 65,
+      "atk": 35,
+      "def": 50,
+      "spa": 120,
+      "spd": 65,
+      "spe": 130
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Flying",
+      "Fairy"
+    ],
+    "prevo": "Merlin 1"
+  },
+  "skua1": {
+    "num": 2054,
+    "gen": 9,
+    "name": "Skua 1",
+    "types": [
+      "Dark",
+      "Flying"
+    ],
+    "abilities": {
+      "0": "Gluttony",
+      "1": "Pickpocket",
+      "H": "Moody"
+    },
+    "baseStats": {
+      "hp": 55,
+      "atk": 50,
+      "def": 50,
+      "spa": 35,
+      "spd": 45,
+      "spe": 90
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Flying"
+    ],
+    "evos": [
+      "Skua 2"
+    ]
+  },
+  "skua2": {
+    "num": 2055,
+    "gen": 9,
+    "name": "Skua 2",
+    "types": [
+      "Dark",
+      "Flying"
+    ],
+    "abilities": {
+      "0": "Gluttony",
+      "1": "Pickpocket",
+      "H": "Moody"
+    },
+    "baseStats": {
+      "hp": 75,
+      "atk": 85,
+      "def": 75,
+      "spa": 55,
+      "spd": 65,
+      "spe": 110
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Flying"
+    ],
+    "prevo": "Skua 1"
+  },
+  "sunarthorse": {
+    "num": 2056,
+    "gen": 9,
+    "name": "Sun Art Horse",
+    "types": [
+      "Fire"
+    ],
+    "abilities": {
+      "0": "Contrary",
+      "H": "Drought"
+    },
+    "baseStats": {
+      "hp": 75,
+      "atk": 105,
+      "def": 65,
+      "spa": 85,
+      "spd": 60,
+      "spe": 100
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Field"
+    ]
+  },
+  "firework": {
+    "num": 2057,
+    "gen": 9,
+    "name": "Firework",
+    "types": [
+      "Fire",
+      "Ghost"
+    ],
+    "abilities": {
+      "0": "Stalwart",
+      "1": "Prankster",
+      "H": "Dazzling"
+    },
+    "baseStats": {
+      "hp": 50,
+      "atk": 35,
+      "def": 55,
+      "spa": 105,
+      "spd": 75,
+      "spe": 150
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "Amorphous"
+    ]
+  },
+  "drakkoast": {
+    "num": 2059,
     "gen": 9,
     "name": "Drakkoast",
     "types": [
@@ -1781,7 +2011,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     ]
   },
   "drakkoskip": {
-    "num": 2051,
+    "num": 2060,
     "gen": 9,
     "name": "Drakkoskip",
     "types": [
@@ -1813,7 +2043,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     ]
   },
   "berserkkar": {
-    "num": 2052,
+    "num": 2061,
     "gen": 9,
     "name": "Berserkkar",
     "types": [
@@ -1842,7 +2072,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "prevo": "Drakkoskip"
   },
   "berserkkarmega": {
-    "num": 2052,
+    "num": 2061,
     "gen": 9,
     "name": "Berserkkar-Mega",
     "types": [
@@ -1870,10 +2100,36 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     "forme": "Mega",
     "requiredItem": "Berserkkite"
   },
-  "ebeoverlord": {
-    "num": 2054,
+  "sednawhale": {
+    "num": 2062,
     "gen": 9,
-    "name": "EBE-Overlord",
+    "name": "Sedna Whale",
+    "types": [
+      "Water"
+    ],
+    "gender": "N",
+    "abilities": {
+      "0": "Liquid Voice",
+      "H": "Filter"
+    },
+    "baseStats": {
+      "hp": 170,
+      "atk": 60,
+      "def": 90,
+      "spa": 110,
+      "spd": 100,
+      "spe": 50
+    },
+    "heightm": 1,
+    "weightkg": 1,
+    "eggGroups": [
+      "No Eggs"
+    ]
+  },
+  "kiankrab": {
+    "num": 2065,
+    "gen": 9,
+    "name": "Kiankrab",
     "types": [
       "Bug",
       "Steel"
@@ -1898,7 +2154,7 @@ export const Pokedex: import("../sim/dex-species").SpeciesDataTable = {
     ]
   },
   "cthulfin": {
-    "num": 2056,
+    "num": 2066,
     "gen": 9,
     "name": "Cthulfin",
     "types": [

@@ -219,7 +219,7 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "OU",
     "doublesTier": "DOU"
   },
-  "ebeguardian": {
+  "quarklet": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
@@ -231,7 +231,7 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "UU",
     "doublesTier": "DUU"
   },
-  "ebesentinel": {
+  "surveivalve": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
@@ -242,6 +242,42 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
   "muskoatmega": {
     "tier": "OU",
     "doublesTier": "DOU"
+  },
+  "wickid": {
+    "tier": "NFE",
+    "doublesTier": "NFE"
+  },
+  "wicker2": {
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  "merlin1": {
+    "tier": "NFE",
+    "doublesTier": "NFE"
+  },
+  "merlin2": {
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  "skua1": {
+    "tier": "NFE",
+    "doublesTier": "NFE"
+  },
+  "skua2": {
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  "sunarthorse": {
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  "firework": {
+    "tier": "OU",
+    "doublesTier": "DOU"
+  },
+  "virusbaby": {
+    "tier": "UU",
+    "doublesTier": "DUU"
   },
   "drakkoast": {
     "tier": "NFE",
@@ -259,35 +295,51 @@ export const FormatsData: import("../sim/dex-species").SpeciesFormatsDataTable =
     "tier": "Uber",
     "doublesTier": "DUber"
   },
-  "virusbaby": {
-    "tier": "UU",
-    "doublesTier": "DUU"
-  },
-  "ebeoverlord": {
+  "sednawhale": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
-  "volcanolegendary": {
+  "pingawalrus": {
     "tier": "UU",
     "doublesTier": "DUU"
+  },
+  "silapinuaguy": {
+    "tier": "UU",
+    "doublesTier": "DUU"
+  },
+  "silapinuaguysunny": {
+    "tier": "UU",
+    "doublesTier": "DUU"
+  },
+  "silapinuaguyrainy": {
+    "tier": "UU",
+    "doublesTier": "DUU"
+  },
+  "silapinuaguysnowy": {
+    "tier": "UU",
+    "doublesTier": "DUU"
+  },
+  "kiankrab": {
+    "tier": "OU",
+    "doublesTier": "DOU"
   },
   "cthulfin": {
     "tier": "OU",
     "doublesTier": "DOU"
   },
-  "sednawhale": {
-    "tier": "UU",
-    "doublesTier": "DUU"
-  },
-  "aurora": {
-    "tier": "UU",
-    "doublesTier": "DUU"
-  },
-  "auroracorrupted": {
-    "tier": "UU",
-    "doublesTier": "DUU"
-  },
   "virus": {
+    "tier": "UU",
+    "doublesTier": "DUU"
+  },
+  "auriurge": {
+    "tier": "UU",
+    "doublesTier": "DUU"
+  },
+  "auriurgecorrupted": {
+    "tier": "UU",
+    "doublesTier": "DUU"
+  },
+  "unusedvolcanoguy": {
     "tier": "UU",
     "doublesTier": "DUU"
   },
